@@ -123,12 +123,12 @@
       "notes": "BA7ATH-discovered. Critical for bct-shield skill — affects import financing 2026."
     },
     {
-      "id": "tunisia-forex-deregulation-dec-2025",
-      "label": "Tunisie — fin règle forex 50 ans (déc 2025), comptes devises freelance",
+      "id": "tunisia-forex-deregulation-dec-2025-announcement",
+      "label": "Tunisia — Dec 2025 announcement: end of the 50-year forex conversion rule (NOT YET ENFORCEABLE)",
       "url": "https://launchbaseafrica.com/2025/12/04/tunisia-scraps-50-year-forex-rule-to-retain-tech-talent-and-startups/",
-      "status": "verified",
-      "last_checked": "2026-05-10",
-      "notes": "Freelancers peuvent désormais recevoir et conserver devises sans conversion forcée. Inverse 50 ans de répression du change."
+      "status": "announcement_only_not_executory",
+      "last_checked": "2026-05-11",
+      "notes": "Announcement only. No application decrees (اوامر ترتيبية / arrêtés d'application) published in JORT yet. Old Code des Changes regime stays in force until those decrees are gazetted. Check JORT weekly."
     },
     {
       "id": "bna-compte-devises-ppr",

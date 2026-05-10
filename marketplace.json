@@ -1,33 +1,33 @@
 {
   "name": "paperasse-tn",
-  "version": "0.1.0",
-  "description": "Skills Claude pour la paperasse tunisienne — freelancer, dev, jeune entrepreneur. Fork TN du repo paperasse (FR).",
+  "version": "0.2.0",
+  "description": "Claude Skills for the Tunisian paperwork stack — freelancer, dev, young founder. TN fork of the paperasse (FR) repo. Reference language: English (B2). State-facing legal output: French.",
   "country": "TN",
-  "language": ["fr", "ar-tn"],
+  "language": ["en", "fr", "ar-tn"],
   "license": "MIT",
-  "repository": "local",
+  "repository": "https://github.com/YassineAta/paperasse-tn",
   "maintainer": "paperasse-tn contributors",
-  "disclaimer": "Outil d'aide à la compréhension. Ne remplace ni expert-comptable agréé OECT, ni avocat, ni notaire. Toute décision fiscale/juridique doit être validée par un professionnel agréé.",
+  "disclaimer": "Educational and compliance-assistance tool. Does NOT replace a registered expert-comptable (OECT), a lawyer, or a notary. Every fiscal or legal decision must be validated by a licensed professional. Legal text is published per the live JORT — verify before acting.",
   "skills": [
     {
       "slug": "mo7aseb",
-      "name": "Mo7aseb — Expert-Comptable IA TN",
+      "name": "Mo7aseb — TN Accountant AI",
       "path": "mo7aseb/SKILL.md",
-      "scope": "PCG TN simplifié, IRPP, IS, TVA, CNSS indépendant, régime forfaitaire vs réel, factures, déclarations",
+      "scope": "Simplified TN chart of accounts, IRPP, IS, VAT, independent CNSS, forfaitaire vs real regime, invoicing, declarations",
       "tools_required": ["Read", "Grep", "Bash"]
     },
     {
       "slug": "bct-shield",
-      "name": "BCT-Shield — Compliance Change TN",
+      "name": "BCT-Shield — TN Forex Compliance",
       "path": "bct-shield/SKILL.md",
-      "scope": "Code des Changes, circulaires BCT (2025-13, 2026-04), déréglementation forex déc 2025, compte PPR Devises, carte technologique, Diwana tech import",
+      "scope": "Code des Changes (1976 + 1993-13 amendments — still in force), BCT circulars (2025-13, 2025-10, 2026-04), the Dec 2025 forex law (announced, not yet enforceable — no application decrees in JORT), PPR Devises account, technological card, EOR / payout platforms (Deel, Remote, Payoneer, Wise, Upwork), tech import customs",
       "tools_required": ["Read", "Grep"]
     },
     {
       "slug": "3adel-ichhad",
-      "name": "3adel-Ichhad — Notaire/Juriste IA TN",
+      "name": "3adel-Ichhad — TN Notary/Counsel AI",
       "path": "3adel-ichhad/SKILL.md",
-      "scope": "Code des Sociétés Commerciales, statuts SUARL/SARL, inscription RNE, déclaration existence BCI, friction clerk RNE",
+      "scope": "Code des Sociétés Commerciales, SUARL / SARL articles of association, RNE registration, BCI declaration of existence, NAT activity codes (INS / NACE Rev. 2) for tech profiles, RNE clerk anti-friction",
       "tools_required": ["Read", "Grep"]
     }
   ],
@@ -38,7 +38,7 @@
   },
   "verification": {
     "protocol": "triple_fact_check",
-    "markers": ["[REQUIRES MANUAL LEGAL VERIFICATION]", "[REQUIRES NOTAIRE SIGNATURE]"],
+    "markers": ["[REQUIRES MANUAL LEGAL VERIFICATION]", "[REQUIRES NOTAIRE SIGNATURE]", "[NAT CODE UNRESOLVED]"],
     "audit": "data/sources.json (last_checked + status fields)",
     "link_checker": "evals/check_sources.py"
   },

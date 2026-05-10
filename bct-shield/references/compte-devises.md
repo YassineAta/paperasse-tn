@@ -1,119 +1,122 @@
-# Compte Devises — instruments pratiques pour freelancer tunisien
+# Foreign-currency account — practical guide for Tunisian freelancers
 
-## Pourquoi ouvrir un compte devises
+## Why open a foreign-currency account
 
-Post-dérégulation déc 2025 : le freelance tunisien peut **recevoir et conserver** des devises sans conversion forcée. L'instrument bancaire dédié est le **Compte Personne Physique Résidente (PPR) en devises** ou en dinars convertibles.
+The dedicated banking instrument is the **PPR Devises** account (Resident Individual Foreign-Currency Account, *Compte Personne Physique Résidente en devises*) or a Convertible Dinar account.
 
-Avantages :
-- Recevoir USD/EUR sans subir le spread défavorable de conversion auto
-- Conserver des devises pour paiements internationaux (SaaS, cloud, plateformes étrangères)
-- Convertir au taux choisi (moment opportun)
-- Plus de sécurité contre la dépréciation du dinar
+**Important context (May 2026):** the December 2025 forex law promised that freelancers would be able to **receive and hold** foreign currency without forced conversion. However, **no application decrees have been published in JORT yet**, so the old regime is still in force in practice. Operate under the old rules until the decrees land.
 
-## Compte PPR Devises — caractéristiques
+Benefits of having a PPR Devises today, even under the old regime:
+- Receive USD or EUR while avoiding the worst auto-conversion spread.
+- Hold a working balance for international payments (SaaS, cloud, foreign platforms) within current limits.
+- Convert at a chosen moment, at the daily rate.
+- A small buffer against TND depreciation.
 
-[src: bna.tn — compte-personne-physique-residente-en-devises-ou-en-dinars-convertibles]
+## PPR Devises — features
 
-| Caractéristique | Valeur |
+[src: bna.tn — *compte-personne-physique-residente-en-devises-ou-en-dinars-convertibles*]
+
+| Feature | Value |
 |---|---|
-| Public | Tout résident tunisien (personne physique) |
-| Devises acceptées | USD, EUR, GBP, autres devises convertibles |
-| Source autorisée | Revenus d'exportation services, revenus étrangers, transferts familiaux étrangers, etc. |
-| Convertibilité vers étranger | Oui, sous conditions BCT (motif justifié) |
-| Conversion vers TND | À la demande, au taux interbancaire du jour |
-| Frais de tenue | Variables selon banque (souvent 10-50 DT/trim) |
-| Carte associée | Carte internationale possible (carte technologique pour paiements en ligne) |
+| Who can open it | Any Tunisian resident (individual) |
+| Accepted currencies | USD, EUR, GBP, other convertible currencies |
+| Allowed source of funds | Service-export income, foreign income, family remittances, etc. |
+| Outbound convertibility | Yes, under BCT conditions (justified purpose) |
+| Conversion to TND | On request, at the daily interbank rate |
+| Account fees | Vary by bank (often 10–50 TND per quarter) |
+| Linked card | International card possible (the technological card for online payments) |
 
-## Banques offrant des PPR Devises
+## Banks offering PPR Devises
 
-| Banque | URL produit | Note |
+| Bank | Product URL | Note |
 |---|---|---|
-| BNA | http://www.bna.tn/fr/compte-personne-physique-residente-en-devises-ou-en-dinars-convertibles.755.html | Référence canonique trouvée |
-| BIAT | biat.com.tn (chercher "compte devises") | [REQUIRES VERIFICATION] |
+| BNA | http://www.bna.tn/fr/compte-personne-physique-residente-en-devises-ou-en-dinars-convertibles.755.html | Canonical reference found |
+| BIAT | biat.com.tn (search "compte devises") | [REQUIRES VERIFICATION] |
 | Attijari Bank | attijaribank.com.tn | [REQUIRES VERIFICATION] |
 | ATB | atb.tn | [REQUIRES VERIFICATION] |
 | Amen Bank | amenbank.com.tn | [REQUIRES VERIFICATION] |
 | BTK | btknet.com | [REQUIRES VERIFICATION] |
 
-> Astuce comparative : appeler 2-3 banques avant ouverture pour comparer **frais de tenue + commissions virement reçu + grille de conversion (spread vs interbancaire)**.
+> Comparison tip: call 2 or 3 banks before opening to compare **maintenance fees + incoming-transfer commissions + conversion grid (spread vs interbank)**.
 
-## Procédure d'ouverture
+## How to open one
 
-1. RDV avec le conseiller bancaire
-2. Pièces à fournir :
-   - CIN + justificatif domicile
-   - Attestation d'inscription RNE (patente ou société)
-   - Source de revenu prévue (contrat freelance, attestation client, plateforme)
-   - Pour SUARL : statuts + extrait RNE + PV nomination gérant
-3. Premier dépôt (souvent symbolique : 100 EUR/USD)
-4. Signature convention compte + activation
-5. Délai : 7-15 jours ouvrés
+1. Book an appointment with a bank advisor.
+2. Bring:
+   - National ID card + proof of address
+   - RNE registration certificate (patente or company)
+   - Expected source of income (freelance contract, client attestation, platform statement)
+   - For a SUARL: articles of association + RNE extract + the appointment minutes of the manager
+3. Initial deposit (often symbolic: 100 EUR / USD).
+4. Sign the account agreement and activate.
+5. Timing: 7–15 business days.
 
-## Carte technologique
+## Technological card
 
-[REQUIRES MANUAL LEGAL VERIFICATION: plafond carte technologique freelancer 2026 — historiquement 6 000 DT/an mais a évolué]
+[REQUIRES MANUAL LEGAL VERIFICATION: 2026 technological-card annual cap for freelancers — historically around 6 000 TND, but it has moved]
 
-- Carte associée au compte permettant les paiements en ligne en devise
-- Utile pour : abonnements SaaS, AWS/cloud, achats logiciels étrangers
-- Plafond annuel imposé par la BCT (varie selon profil)
-- Conversion automatique au taux du jour si retrait depuis compte TND
+- A card linked to the account, used for online payments in foreign currency.
+- Use cases: SaaS subscriptions, AWS / cloud, foreign software purchases.
+- Annual cap is set by the BCT and varies by profile.
+- If the source is a TND account, conversion happens automatically at the daily rate.
 
-## Plateformes de paiement freelance — workflow recommandé
+## Freelance payment platforms — recommended workflow
 
-### Option A — Payoneer (la plus utilisée par les freelancers TN)
+### Option A — Payoneer (most used by TN freelancers)
 
-1. Créer compte Payoneer (gratuit)
-2. Lier à Upwork / Fiverr / autres plateformes → réception USD
-3. Demander Payoneer → virement vers ton **compte PPR Devises** tunisien
-4. Frais : ~3 USD par virement + spread 1-2%
-5. Délai : 2-5 jours ouvrés
+1. Create a free Payoneer account.
+2. Link it to Upwork / Fiverr / other platforms → receive USD.
+3. Request a Payoneer payout to your Tunisian **PPR Devises** account.
+4. Fees: about 3 USD per transfer + a 1–2% spread.
+5. Timing: 2–5 business days.
 
-### Option B — Wise (anciennement TransferWise)
+### Option B — Wise (formerly TransferWise)
 
-- Pas de compte multidevises pour résidents TN (limité par Wise)
-- Mais utilisable pour **recevoir** SWIFT direct → ton PPR Devises
-- Frais plus bas que Payoneer dans certains cas
+- Multi-currency accounts are not available to TN residents (Wise limits this).
+- Wise can still be used to **receive** SWIFT transfers directly into your PPR Devises.
+- Sometimes cheaper than Payoneer.
 
-### Option C — Virement SWIFT direct
+### Option C — Direct SWIFT
 
-- Client paie directement vers ton compte PPR Devises via SWIFT
-- Frais : 25-50 EUR par virement reçu + spread bancaire
-- Délai : 2-7 jours ouvrés
-- **Le plus propre** pour audit BCT/Fisc
+- The client pays directly to your PPR Devises via SWIFT.
+- Fees: 25–50 EUR per incoming transfer + the bank's spread.
+- Timing: 2–7 business days.
+- **The cleanest option** for a BCT or tax audit.
 
-### Option D — Deel / Remote / autres EOR
+### Option D — Deel / Remote / other EORs
 
-- Plateformes "Employer of Record" — verse en USD/EUR
-- Workflow identique à Payoneer
-- Avantages : contrat de travail auto-généré, conformité fiscale source
+- "Employer of Record" platforms paying in USD / EUR.
+- Same workflow as Payoneer.
+- Bonus: an auto-generated employment contract and source-side tax compliance.
 
 ### Option E — Stripe
 
-- **Non disponible en Tunisie** au 2026-05 pour les freelancers TN résidents [REQUIRES MANUAL LEGAL VERIFICATION: confirmer statut Stripe TN à jour]
-- Workarounds : Stripe Atlas (entité US), mais complications fiscales
+- **Not available to TN-resident freelancers** as of May 2026 [REQUIRES MANUAL LEGAL VERIFICATION: confirm current Stripe TN status].
+- Workarounds exist (e.g. Stripe Atlas with a US entity), but they create tax complications.
 
-## Conformité fiscale — déclaration des revenus en devises
+## Tax compliance — declaring foreign-currency income
 
-⚠️ **Recevoir en devises ne dispense PAS de l'IRPP/IS**
+⚠️ **Receiving in foreign currency does NOT exempt you from IRPP / IS.**
 
-- Convertir le montant brut au TND au taux du jour de l'opération
-- Déclarer dans la déclaration annuelle IRPP (régime réel) ou IS (SUARL)
-- Conserver toutes pièces justificatives 10 ans
+- Convert the gross amount to TND at the daily rate on the transaction date.
+- Declare it in the annual IRPP return (real regime) or IS return (SUARL).
+- Keep all supporting documents for 10 years.
 
-## Audit BCT — risque réel
+## BCT audit — a real risk
 
-- La BCT peut demander à l'intermédiaire agréé (banque) de justifier l'origine de fonds entrants.
-- Banque demande au titulaire de produire les pièces (contrat, facture, etc.) sous 10-30 jours.
-- Si justification insuffisante : compte peut être bloqué jusqu'à régularisation, ou fonds restitués à l'expéditeur.
+- The BCT can ask the licensed intermediary (your bank) to justify the origin of incoming funds.
+- The bank then asks you to produce the documents (contract, invoice, etc.) within 10–30 days.
+- If the justification is insufficient: the account can be blocked until cleared, or the funds returned to the sender.
 
-**Best practice** :
-1. Ouvrir compte PPR Devises dès début d'activité (pas après réception du 1er paiement)
-2. Informer la banque du type d'activité (freelance dev export services)
-3. Garder factures + contrats organisés par client
-4. Convertir périodiquement (vs accumuler des sommes énormes en devises qui attirent l'attention)
+**Best practice:**
+
+1. Open the PPR Devises account at the start of your activity, not after the first payment lands.
+2. Tell the bank what your activity is (freelance dev, service export).
+3. Keep invoices and contracts organized by client.
+4. Convert periodically rather than accumulating huge foreign-currency balances that attract attention.
 
 ## Sources
 
-- `data/sources.json` → `bna-compte-devises-ppr`, `tunisia-forex-deregulation-dec-2025`
+- `data/sources.json` → `bna-compte-devises-ppr`, `tunisia-forex-deregulation-dec-2025-announcement`
 - `data/bct_circulars.json` → `compte_devises_ppr`
-- `bct-circulaires.md` (cadre réglementaire)
+- `bct-circulaires.md` (regulatory framework)

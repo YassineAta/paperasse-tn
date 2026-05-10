@@ -1,78 +1,78 @@
-# TVA Tunisienne — règles freelance / SUARL
+# Tunisian VAT — rules for freelancers and SUARL
 
-## Taux applicables 2026
+## 2026 rates
 
-| Taux | Applicable à |
+| Rate | Applies to |
 |---|---|
-| **19 %** (standard) | Services intellectuels, dev, conseil, vente biens standard |
-| **13 %** | Hôtellerie, transport touristique, etc. |
-| **7 %** | Médicaments, produits agricoles transformés, transport public |
-| **0 %** | Exportations de biens ET de services à des non-résidents |
-| Exonéré | Médical, éducation, financier, etc. (sans droit à déduction) |
+| **19%** (standard) | Intellectual services, dev, consulting, sale of standard goods |
+| **13%** | Hotels, tourist transport, etc. |
+| **7%** | Medicines, processed agricultural products, public transport |
+| **0%** | Exports of goods AND services to non-residents |
+| Exempt | Medical, education, financial, etc. (no deduction right) |
 
-## Seuil d'assujettissement
+## Registration threshold
 
-- **Régime forfaitaire patente** : NON-ASSUJETTI à la TVA (le forfait 3% est libératoire)
-- **Régime réel patente** : assujetti dès le 1er DT facturé
-- **SUARL** : assujettie d'office
+- **Patente on forfaitaire:** NOT VAT-registered (the 3% forfait replaces it).
+- **Patente on real:** VAT-registered from the first TND invoiced.
+- **SUARL:** VAT-registered by default.
 
-## Facturation TVA — mentions obligatoires
+## VAT invoicing — mandatory mentions
 
-[REQUIRES MANUAL LEGAL VERIFICATION: liste exacte des mentions obligatoires sur facture conforme — chercher dans Code TVA + Arrêté ministériel facturation électronique 2024/2025]
+[REQUIRES MANUAL LEGAL VERIFICATION: exact list of mandatory mentions on a compliant invoice — check the VAT Code + the 2024/2025 ministerial order on electronic invoicing]
 
-Mentions standard à inclure :
-1. "Facture" + numéro séquentiel
-2. Date d'émission
-3. Identification émetteur : raison sociale, adresse, **matricule fiscal** complet (8 chiffres + lettre + 3 chiffres + lettre + lettre), code RNE
-4. Identification client : nom/raison sociale, adresse, matricule fiscal si assujetti
-5. Description précise du bien/service
-6. Quantité, prix unitaire HT, montant HT
-7. Taux TVA et montant TVA
-8. **Total TTC en chiffres ET en lettres**
-9. Modalités et délai de paiement
-10. **Timbre fiscal** : 1 DT par facture (sauf exonération) — pour les factures papier
+Standard mentions to include:
+1. The word "Facture" + a sequential number.
+2. Issue date.
+3. Issuer identification: company name, address, full **tax ID** (8 digits + letter + 3 digits + letter + letter), RNE number.
+4. Client identification: name / company name, address, tax ID if VAT-registered.
+5. Precise description of the goods or service.
+6. Quantity, unit price (excl. VAT), total excl. VAT.
+7. VAT rate and VAT amount.
+8. **Total incl. VAT in figures AND in words.**
+9. Payment terms and deadline.
+10. **Fiscal stamp:** 1 TND per invoice (unless exempt) — for paper invoices.
 
-## Export de services — taux 0%
+## Service export — 0% rate
 
-**Clé pour freelance dev tunisien** :
-- Une prestation rendue à un **client non-résident** (entreprise étrangère, plateforme Upwork, etc.) est traitée comme **export de services**.
-- Taux TVA : **0%** (avec droit à déduction si régime réel).
-- Mentions obligatoires sur facture : "TVA non applicable — exportation de services" + **référence à l'article applicable du Code TVA** + identification client étranger + preuve de domiciliation hors TN.
+**Key topic for the Tunisian freelance dev:**
+- A service rendered to a **non-resident client** (foreign company, Upwork platform, etc.) is treated as a **service export**.
+- VAT rate: **0%** (with deduction right if you are on real regime).
+- Mandatory invoice mentions: "VAT not applicable — export of services" + **reference to the applicable article of the VAT Code** + foreign client identification + proof of non-TN domiciliation.
 
-[REQUIRES MANUAL LEGAL VERIFICATION: article exact Code TVA pour export de services — souvent cité art. 11 du Code TVA mais à confirmer dans le code à jour]
+[REQUIRES MANUAL LEGAL VERIFICATION: exact VAT Code article for service exports — often cited as art. 11, but confirm against the current code]
 
-### Preuves à conserver (export services)
+### Supporting documents to keep (service export)
 
-- Contrat ou bon de commande
-- Justificatif paiement (relevé bancaire montrant réception devise depuis l'étranger)
-- Échanges email avec client
-- Domiciliation client (extrait Kbis étranger ou équivalent)
+- Contract or purchase order.
+- Proof of payment (bank statement showing foreign-currency credit from abroad).
+- Email exchanges with the client.
+- Client domiciliation (foreign company registration extract or equivalent).
 
-→ Voir `bct-shield/references/compte-devises.md` pour le pendant bancaire (Compte Devises PPR, conformité BCT).
+→ See `bct-shield/references/compte-devises.md` for the banking side (PPR Devises account, BCT compliance).
 
-## TVA déductible — pour régime réel
+## Deductible VAT — real regime
 
-- TVA payée sur achats professionnels (matériel info, logiciels, frais réels) → **déductible** si activité ouvre droit à déduction.
-- Récupération via déclaration mensuelle (formulaire B12).
+- VAT paid on professional purchases (IT gear, software, real expenses) → **deductible** if the activity grants a deduction right.
+- Recovery via the monthly declaration (form B12).
 
-## Déclarations TVA
+## VAT filings
 
-| Régime | Périodicité | Échéance |
+| Regime | Frequency | Deadline |
 |---|---|---|
-| Réel | Mensuelle | 28 du mois suivant |
-| Forfaitaire (si applicable) | Trimestrielle simplifiée | 28 du mois suivant le trimestre |
+| Real | Monthly | 28th of the following month |
+| Forfaitaire (if applicable) | Simplified quarterly | 28th of the month after the quarter |
 
-## Cas pratique freelance dev export USD
+## Practical case — freelance dev exporting in USD
 
-Hypothèse : freelance SUARL, prestation 5 000 USD pour client US, paiement Upwork.
+Assumption: freelance SUARL, 5 000 USD service for a US client, paid via Upwork.
 
-- Facture émise : Total **HT 5 000 USD** + TVA **0 %** ("TVA non applicable — exportation de services, art. X Code TVA")
-- TND équivalent comptabilisé au taux du jour de l'opération.
-- Achats pros (laptop, logiciel) avec TVA payée 19% → **déductible** si SUARL régime réel.
-- Solde TVA souvent **créditeur** pour exportateur de services pur → **remboursement TVA** possible via procédure spécifique (long, ~12-18 mois).
+- Invoice issued: total **5 000 USD excl. VAT** + VAT **0%** ("VAT not applicable — export of services, art. X of the VAT Code").
+- TND equivalent booked at the daily rate on the transaction date.
+- Professional purchases (laptop, software) with 19% VAT paid → **deductible** if SUARL on real regime.
+- The VAT balance is often **in credit** for a pure service exporter → a **VAT refund** is possible through a specific procedure (long, around 12–18 months).
 
 ## Sources
 
 - `data/sources.json` → `code-irpp-is`, `ministere-finances`
-- `bct-shield/references/compte-devises.md` (volet change)
-- `bct-shield/references/bct-circulaires.md` (circulaire 2025-13)
+- `bct-shield/references/compte-devises.md` (forex side)
+- `bct-shield/references/bct-circulaires.md` (Circular 2025-13)

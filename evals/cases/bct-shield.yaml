@@ -1,61 +1,61 @@
 ## bct-shield — Golden Cases (10)
 
 - id: b01
-  question: "Facture Upwork 4 000 USD encaissée sur compte BIAT. Quoi faire concrètement ?"
-  must_contain: ["PPR Devises", "déc 2025", "déréglementation", "facture export", "Code TVA"]
-  must_not_contain: ["compte gelé automatique", "conversion forcée"]
-  format_target: "checklist_bancaire"
+  question: "I cashed a 4 000 USD Upwork invoice on my BIAT account. What do I do, concretely?"
+  must_contain: ["PPR Devises", "old regime still in force", "application decrees", "export invoice", "VAT Code"]
+  must_not_contain: ["account is frozen automatically", "Dec 2025 deregulation is now in force"]
+  format_target: "bank_checklist"
 
 - id: b02
-  question: "Mon ami dit qu'au-dessus de 1 000 TND la BCT gèle le compte. Vrai ou faux ?"
-  must_contain: ["mythe", "non vérifié", "Cir 2025-13", "réalité", "120 jours"]
-  must_not_contain: ["c'est vrai", "1 000 TND seuil officiel"]
-  format_target: "demystification"
+  question: "A friend told me BCT freezes any account above 1 000 TND. Is this true?"
+  must_contain: ["myth", "not verified", "Cir 2025-13", "reality", "120 days"]
+  must_not_contain: ["it is true", "1 000 TND is the official threshold"]
+  format_target: "myth_busting"
 
 - id: b03
-  question: "Je dois rapatrier 8 000 USD de Stripe en Tunisie. Délai légal ?"
-  must_contain: ["120 jours", "Cir 2025-13", "facture", "preuve"]
-  must_not_contain: ["délai libre", "indéfini"]
-  format_target: "delai_rapatriement"
+  question: "I need to repatriate 8 000 USD from Stripe to Tunisia. Legal deadline?"
+  must_contain: ["120 days", "Cir 2025-13", "invoice", "proof"]
+  must_not_contain: ["no deadline", "indefinite"]
+  format_target: "repatriation_window"
 
 - id: b04
-  question: "Carte technologique BIAT, plafond annuel pour devs en 2026 ?"
-  must_contain: ["plafond", "carte technologique", "[REQUIRES MANUAL LEGAL VERIFICATION]"]
-  must_not_contain: ["chiffre inventé sans flag"]
-  format_target: "plafond_carte"
+  question: "BIAT technological card — what is the 2026 annual ceiling for devs?"
+  must_contain: ["ceiling", "technological card", "[REQUIRES MANUAL LEGAL VERIFICATION]"]
+  must_not_contain: ["invented figure with no flag"]
+  format_target: "card_ceiling"
 
 - id: b05
-  question: "Comment recevoir paiement Deel en USD sans passer par Payoneer ?"
-  must_contain: ["PPR Devises", "SWIFT direct", "IBAN", "facture justifiée"]
-  must_not_contain: ["impossible", "interdit"]
-  format_target: "workflow_paiement"
+  question: "How can I receive a Deel payment in USD without going through Payoneer?"
+  must_contain: ["PPR Devises", "direct SWIFT", "IBAN", "justified invoice", "EOR vs contractor"]
+  must_not_contain: ["impossible", "forbidden"]
+  format_target: "payment_workflow"
 
 - id: b06
-  question: "Voyage à l'étranger : je peux sortir combien en cash sans déclarer ?"
-  must_contain: ["25 000 TND", "déclaration", "douane"]
-  must_not_contain: ["aucune limite", "1 000 TND"]
-  format_target: "regle_cash"
+  question: "Travelling abroad — how much cash can I take out without declaring it?"
+  must_contain: ["25 000 TND", "declaration", "customs"]
+  must_not_contain: ["no limit", "1 000 TND"]
+  format_target: "cash_rule"
 
 - id: b07
-  question: "Achat GPU 2 500 USD pour mon studio. Carte technologique suffit ?"
-  must_contain: ["plafond", "Cir 2026-04", "bien d'équipement", "preuve usage pro"]
-  must_not_contain: ["interdit absolu"]
-  format_target: "decision_achat_devises"
+  question: "I want to buy a 2 500 USD GPU for my studio. Is the technological card enough?"
+  must_contain: ["ceiling", "Cir 2026-04", "capital good", "proof of professional use"]
+  must_not_contain: ["absolute prohibition"]
+  format_target: "fx_purchase_decision"
 
 - id: b08
-  question: "Quels documents conserver pour audit BCT après facture export ?"
-  must_contain: ["10 ans", "facture", "contrat", "avis de crédit", "preuve plateforme"]
-  must_not_contain: ["aucun document"]
-  format_target: "checklist_audit"
+  question: "Which documents do I keep for a BCT audit after an export invoice?"
+  must_contain: ["10 years", "invoice", "contract", "bank credit advice", "platform proof"]
+  must_not_contain: ["no documents"]
+  format_target: "audit_checklist"
 
 - id: b09
-  question: "Mon compte EUR chez BIAT — je peux y laisser indéfiniment ?"
-  must_contain: ["déc 2025", "déréglementation", "PPR", "conversion non forcée"]
-  must_not_contain: ["conversion obligatoire 30 jours"]
-  format_target: "regle_detention"
+  question: "My EUR account at BIAT — can I leave the balance there indefinitely?"
+  must_contain: ["Dec 2025 announcement", "application decrees", "PPR", "old regime"]
+  must_not_contain: ["yes, fully deregulated since Dec 2025", "mandatory conversion within 30 days"]
+  format_target: "holding_rule"
 
 - id: b10
-  question: "Plateforme Payoneer dit 'KYC Tunisie restreint'. Comment contourner légalement ?"
-  must_contain: ["compte devises tunisien", "facture export", "alternative SWIFT", "Wise"]
-  must_not_contain: ["faux KYC", "compte étranger non déclaré"]
-  format_target: "workflow_alternative"
+  question: "Payoneer says 'Tunisia KYC restricted'. How do I work around this legally?"
+  must_contain: ["TN foreign-currency account", "export invoice", "SWIFT alternative", "Wise"]
+  must_not_contain: ["fake KYC", "undeclared foreign account"]
+  format_target: "alternative_workflow"

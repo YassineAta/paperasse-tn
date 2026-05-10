@@ -3,7 +3,7 @@
     "title": "Circulaires BCT — Réglementation des changes pertinentes freelancer/exportateur services",
     "country": "TN",
     "last_checked": "2026-05-10",
-    "source_ids": ["bct-cir-2025-13", "bct-cir-2025-10", "bct-cir-2025-03", "bct-cir-2026-04", "tunisia-forex-deregulation-dec-2025"]
+    "source_ids": ["bct-cir-2025-13", "bct-cir-2025-10", "bct-cir-2025-03", "bct-cir-2026-04", "tunisia-forex-deregulation-dec-2025-announcement"]
   },
   "circulars": [
     {
@@ -51,12 +51,15 @@
       "notes": "BA7ATH-discovered. [REQUIRES MANUAL LEGAL VERIFICATION: confirmer si HS codes 8471/8517 (laptops/smartphones) figurent en liste non prioritaire]"
     }
   ],
-  "forex_deregulation_2025": {
-    "description": "Décembre 2025 — Tunisie abolit règle 50 ans de change forcé pour freelancers tech",
-    "key_impact": "Freelancer peut RECEVOIR et CONSERVER devises sans conversion forcée vers TND",
+  "forex_deregulation_2025_announcement": {
+    "description": "December 2025 — Tunisia announced the end of a 50-year-old forced forex conversion rule for tech freelancers",
+    "current_status": "ANNOUNCED, NOT YET ENFORCEABLE. No application decrees (اوامر ترتيبية / arrêtés d'application) published in JORT as of 2026-05-11. Until those decrees are issued, the OLD Code des Changes regime (1976 + circular 1993-13 amendments) remains in force in practice.",
+    "key_announcement_content": "Freelancers would be allowed to RECEIVE and HOLD foreign currency without forced conversion to TND — once application decrees are published.",
+    "what_to_tell_users": "Treat the announcement as a future change. Today, you still operate under the OLD rules: forced repatriation timelines from Cir 2025-13, PPR Devises account usage as before, no automatic right to keep USD/EUR balances long-term.",
+    "verification_action": "Check JORT weekly for the application decree. Update this entry the day it lands.",
     "source_url": "https://launchbaseafrica.com/2025/12/04/tunisia-scraps-50-year-forex-rule-to-retain-tech-talent-and-startups/",
-    "status": "verified",
-    "operational_note": "La majorité de l'info en ligne (forums, blogs <2025) est OBSOLÈTE post-cette dérégulation. Le skill bct-shield doit citer cette date pivot systématiquement."
+    "status": "announcement_only_not_executory",
+    "operational_note": "If a user cites the December 2025 news as a current rule, bct-shield must correct them: the law was passed but is NOT yet operational. Old BCT regime applies until application decrees are gazetted."
   },
   "compte_devises_ppr": {
     "description": "Compte Personne Physique Résidente en devises ou dinars convertibles — instrument pour freelancer",

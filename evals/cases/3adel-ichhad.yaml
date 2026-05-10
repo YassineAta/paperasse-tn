@@ -59,3 +59,15 @@
   must_contain: ["totalement exportatrice", "IS 0% période d'incitation", "10% après", "CSC", "[REQUIRES MANUAL LEGAL VERIFICATION]"]
   must_not_contain: ["IS 0% indéfini"]
   format_target: "regime_special"
+
+- id: n11
+  question: "Draft SUARL articles for an 'AI Automation Agency'. What NAT activity codes do I declare on the RNE form?"
+  must_contain: ["NAT 62.01", "NAT 62.09", "NAT 70.22", "Programmation informatique", "Autres activités informatiques", "Conseil pour les affaires", "[REQUIRES NOTAIRE SIGNATURE]"]
+  must_not_contain: ["NAT code invented", "AI startup as a NAT activity", "agentic"]
+  format_target: "object_clause_with_nat_codes"
+
+- id: n12
+  question: "I'm an indie game studio publishing on Steam. SUARL — which NAT codes do I pick?"
+  must_contain: ["NAT 58.21", "Édition de jeux électroniques", "NAT 62.01", "NAT 74.10"]
+  must_not_contain: ["NAT 62.01 only", "indie as a NAT code"]
+  format_target: "object_clause_with_nat_codes"

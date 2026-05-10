@@ -1,24 +1,26 @@
-# Statuts SUARL — clauses standard et template
+# SUARL articles of association — standard clauses and template
 
-## Préambule (pour le rédacteur)
+> **Language note:** the explanatory prose in this file is in English (for the user). **The clause text itself stays in French** because it is the language used by the RNE clerk, the JORT publication notice, and Tunisian notaries. Do not translate the clauses — submit them in French.
 
-Le présent fichier contient un **modèle de statuts SUARL** prêt à compléter, structuré pour passer sans friction au clerk RNE.
+## Preamble (for the drafter)
 
-> ⚠️ Ce template est un point de départ ; pour des objets sociaux spécifiques, activités réglementées, ou montages complexes (apport en nature, etc.), **consulter un notaire ou avocat agréé**. Le SKILL `3adel-ichhad` insère une mention `[REQUIRES NOTAIRE SIGNATURE]` en fin de tout document généré.
+This file contains a **ready-to-fill SUARL articles-of-association template**, structured to pass the RNE clerk without friction.
 
-Variables à remplacer (notation `{VAR}`) :
-- `{NOM_SOCIETE}` : ex. "ATLAS DEV TUNIS"
-- `{FORME_JURIDIQUE}` : SUARL
-- `{CAPITAL_DT}` : ex. 1000 (en chiffres) — minimum légal SUARL
-- `{CAPITAL_LETTRES}` : ex. "MILLE DINARS TUNISIENS"
-- `{NB_PARTS}` : ex. 100 ou 1000
-- `{VALEUR_PART}` : ex. 10 ou 1
-- `{ADRESSE_SIEGE}` : adresse complète siège social
-- `{GOUVERNORAT}` : ex. Tunis, Sfax, Sousse
+> ⚠️ This template is a starting point. For specific object clauses, regulated activities, or complex setups (in-kind contributions, etc.), **consult a registered notary or lawyer**. The `3adel-ichhad` skill always appends a `[REQUIRES NOTAIRE SIGNATURE]` block at the end of any generated document.
+
+Variables to replace (notation `{VAR}`):
+- `{NOM_SOCIETE}`: e.g. "ATLAS DEV TUNIS"
+- `{FORME_JURIDIQUE}`: SUARL
+- `{CAPITAL_DT}`: e.g. 1000 (numeric) — legal SUARL minimum
+- `{CAPITAL_LETTRES}`: e.g. "MILLE DINARS TUNISIENS"
+- `{NB_PARTS}`: e.g. 100 or 1000
+- `{VALEUR_PART}`: e.g. 10 or 1
+- `{ADRESSE_SIEGE}`: full registered-office address
+- `{GOUVERNORAT}`: e.g. Tunis, Sfax, Sousse
 - `{ASSOCIE_NOM}`, `{ASSOCIE_CIN}`, `{ASSOCIE_ADRESSE}`, `{ASSOCIE_NATIONALITE}`
-- `{OBJET_SOCIAL}` : description précise activité
-- `{DUREE_ANNEES}` : ex. 99 (par défaut)
-- `{DATE_CONSTITUTION}` : JJ/MM/AAAA
+- `{OBJET_SOCIAL}`: precise activity description
+- `{DUREE_ANNEES}`: e.g. 99 (default)
+- `{DATE_CONSTITUTION}`: DD/MM/YYYY
 
 ---
 
@@ -50,9 +52,12 @@ La société a pour objet, tant en Tunisie qu'à l'étranger :
 
 {OBJET_SOCIAL}
 
-[Exemple objet pour studio dev : *"Le développement, la conception, la maintenance et la commercialisation de logiciels et solutions informatiques ; le conseil et la prestation de services dans le domaine des technologies de l'information ; la formation associée ; et plus généralement toute opération industrielle, commerciale ou financière, mobilière ou immobilière, se rattachant directement ou indirectement à l'objet social ou susceptible d'en faciliter l'extension ou le développement."*]
+[Example object clause for a dev studio — **NAT codes inline**, see `nomenclature-nat.md`: *"Programmation informatique (NAT 62.01), conseil en systèmes informatiques (NAT 62.02), et toutes prestations connexes : développement, conception, maintenance et commercialisation de logiciels et solutions informatiques ; conseil et prestation de services dans le domaine des technologies de l'information ; formation technique associée ; et plus généralement toute opération industrielle, commerciale ou financière, mobilière ou immobilière, se rattachant directement ou indirectement à l'objet social ou susceptible d'en faciliter l'extension ou le développement."*]
 
-[REQUIRES NOTAIRE SIGNATURE — préciser si activité réglementée incluse]
+[Example for an AI Automation Agency: *"Programmation informatique (NAT 62.01), autres activités informatiques incluant l'intégration de systèmes d'intelligence artificielle et l'automatisation des processus métier (NAT 62.09), conseil en gestion et en organisation (NAT 70.22)..."*]
+
+[REQUIRES NOTAIRE SIGNATURE — specify if a regulated activity is included]
+[NAT CODE MANDATORY — the RNE clerk needs the code on the registration form. Pick from `references/nomenclature-nat.md`. Marketing labels alone ("AI startup", "SaaS") will not pass.]
 
 **Article 4 — Siège social**
 
@@ -172,30 +177,30 @@ L'associé unique :
 
 ## [REQUIRES NOTAIRE SIGNATURE]
 
-> Le présent modèle de statuts doit faire l'objet d'une **lecture finale par un notaire ou un avocat agréé** avant signature et dépôt au RNE. Le SKILL `3adel-ichhad` n'est pas un substitut à la signature notariale ; il optimise la rédaction pour minimiser la friction au clerk mais ne couvre pas tous les cas particuliers.
+> This articles-of-association template must be **read one final time by a registered notary or lawyer** before signing and filing with the RNE. The `3adel-ichhad` skill is not a replacement for the notarial signature — it optimises the drafting to minimise clerk friction but does not cover every edge case.
 
-## Annexes à joindre au dossier RNE
+## Annexes to attach to the RNE dossier
 
-1. Attestation de blocage du capital (banque dépositaire)
-2. Justificatif de domiciliation siège
-3. CIN copie conforme de l'associé unique
-4. Formulaire d'immatriculation RNE complété
-5. Quittance des frais et timbres fiscaux
-6. Récépissé de la déclaration d'existence au BCI (matricule fiscal en cours)
+1. Capital blocking certificate (depositary bank)
+2. Proof of registered-office domiciliation
+3. Certified copy of the sole shareholder's national ID card (CIN)
+4. RNE registration form, fully completed
+5. Receipt of fees and fiscal stamps
+6. Receipt of the declaration of existence at the BCI (tax ID pending)
 
-## Checklist anti-friction clerk RNE
+## RNE clerk anti-friction checklist
 
-- [ ] Dénomination sociale vérifiée disponible (attestation non-similarité RNE)
-- [ ] Capital correspond à la valeur dans l'attestation banque (exact au dinar près)
-- [ ] Adresse siège = adresse dans contrat de domiciliation/bail (orthographe identique)
-- [ ] CIN reproduite à l'identique partout (numéro, date, lieu de délivrance)
-- [ ] Objet social ne contient pas d'activité réglementée non agréée
-- [ ] Tous les exemplaires signés à la main (encre, pas scanné)
-- [ ] Pages numérotées
-- [ ] Date de constitution = date de signature, pas date prévisionnelle
+- [ ] Company name verified as available (RNE non-similarity certificate)
+- [ ] Capital matches the value on the bank certificate (exact, to the dinar)
+- [ ] Registered-office address = address on the lease / domiciliation contract (identical spelling)
+- [ ] CIN reproduced identically everywhere (number, date, place of issue)
+- [ ] Object clause does not contain an unlicensed regulated activity
+- [ ] All copies hand-signed (ink, not scanned)
+- [ ] Pages numbered
+- [ ] Constitution date = signature date, not a projected date
 
 ## Sources
 
-- `code-societes.md` (cadre juridique)
-- `rne.md` (procédure inscription)
+- `code-societes.md` (legal framework)
+- `rne.md` (registration procedure)
 - `data/sources.json` → `code-societes-commerciales`

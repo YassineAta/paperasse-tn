@@ -1,117 +1,119 @@
-# Diwana / Douane Tunisienne — import équipement tech freelancer
+# Diwana / Tunisian Customs — tech equipment imports for freelancers
 
-## Cadre général
+## General framework
 
-Toute importation en Tunisie est soumise à :
-1. **Droits de douane** (selon HS code de la marchandise)
-2. **TVA à l'importation** : 19% sur (CIF + droits de douane)
-3. **Redevance prestation douanière (RPD)** : ~3% sur droits de douane
-4. **Restrictions BCT** (Circulaire 2026-04 — voir `bct-circulaires.md`)
+Every import into Tunisia is subject to:
+1. **Customs duty** (based on the HS code of the goods)
+2. **Import VAT**: 19% on (CIF + customs duty)
+3. **Customs service fee (RPD)**: about 3% on the customs duty
+4. **BCT restrictions** (Circular 2026-04 — see `bct-circulaires.md`)
 
-⚠️ **Mythe à débunker** : il **n'existe pas** de seuil de minimis à 1 000 TND ou tout autre montant. Toute importation, même symbolique, passe par déclaration en douane. [src: data/diwana_tariffs.json `myths_debunked`]
+⚠️ **Myth to bust:** there is **no de minimis threshold** at 1 000 TND or any other amount. Every import, even a symbolic one, goes through a customs declaration. [src: `data/diwana_tariffs.json` → `myths_debunked`]
 
-## Méthode de calcul — CIF
-
-```
-CIF = Coût marchandise + Insurance + Freight
-Total à payer = CIF + (CIF × droit_douane_%) + (CIF × TVA 19%)
-              + (CIF × droit_douane × RPD%)
-```
-
-### Exemple Laptop importé d'Amazon US — CIF 2 000 USD ≈ 6 200 TND
+## Calculation method — CIF
 
 ```
-Droit de douane (HS 8471.30)  : 0%  →   0 TND
-TVA 19% sur CIF                 : 19% → 1 178 TND
-RPD ~3% sur droits             : 0   →   0 TND (car droit = 0)
-                              Total taxes douane ≈ 1 178 TND
-Coût final ≈ 6 200 + 1 178 = 7 378 TND
+CIF = goods cost + insurance + freight
+Total payable = CIF + (CIF × duty_%) + (CIF × VAT 19%)
+              + (CIF × duty_% × RPD%)
 ```
 
-### Exemple Smartphone importé — CIF 800 USD ≈ 2 480 TND
+### Example — Laptop imported from Amazon US — CIF 2 000 USD ≈ 6 200 TND
 
 ```
-Droit de douane (HS 8517.13)  : 20% →   496 TND
-Base TVA                       : 2 480 + 496 = 2 976 TND
-TVA 19%                        : 565 TND
-RPD ~3% sur droits             : 15 TND
-                              Total taxes ≈ 1 076 TND
-Coût final ≈ 2 480 + 1 076 = 3 556 TND  (+ 43.4% vs CIF)
+Customs duty (HS 8471.30) : 0%  →     0 TND
+VAT 19% on CIF             : 19% → 1 178 TND
+RPD ~3% on duty            : 0   →     0 TND (duty = 0)
+                            Customs taxes total ≈ 1 178 TND
+Final cost ≈ 6 200 + 1 178 = 7 378 TND
 ```
 
-## Tarification — items courants freelance / dev
+### Example — Smartphone imported — CIF 800 USD ≈ 2 480 TND
 
-| Item | HS code indicatif | Droit douane | TVA | Charge totale approx. |
+```
+Customs duty (HS 8517.13) : 20% →   496 TND
+VAT base                   : 2 480 + 496 = 2 976 TND
+VAT 19%                    : 565 TND
+RPD ~3% on duty            : 15 TND
+                            Total taxes ≈ 1 076 TND
+Final cost ≈ 2 480 + 1 076 = 3 556 TND  (+43.4% vs CIF)
+```
+
+## Tariffs — common freelancer / dev items
+
+| Item | HS code (indicative) | Duty | VAT | Approx. total load |
 |---|---|---|---|---|
-| Laptop / Ordinateur portable | 8471.30 | **0 %** | 19 % | **19 %** |
+| Laptop / portable computer | 8471.30 | **0 %** | 19 % | **19 %** |
 | Smartphone | 8517.13 | **20 %** | 19 % | **~42.8 %** |
-| Ordinateur de bureau | 8471.41/49 | ~10 % | 19 % | ~30.9 % |
-| Écran / moniteur | 8528.52 | [REQUIRES VERIFICATION] | 19 % | — |
-| Clavier / souris | 8471.60 | [REQUIRES VERIFICATION] | 19 % | — |
-| GPU / Carte graphique (pièce détachée) | 8473.30 | [REQUIRES VERIFICATION] | 19 % | — |
-| Tablette / iPad | 8471.30 | [REQUIRES VERIFICATION — peut être assimilé à smartphone selon usage] | 19 % | — |
+| Desktop computer | 8471.41/49 | ~10 % | 19 % | ~30.9 % |
+| Screen / monitor | 8528.52 | [REQUIRES VERIFICATION] | 19 % | — |
+| Keyboard / mouse | 8471.60 | [REQUIRES VERIFICATION] | 19 % | — |
+| GPU / graphics card (spare part) | 8473.30 | [REQUIRES VERIFICATION] | 19 % | — |
+| Tablet / iPad | 8471.30 | [REQUIRES VERIFICATION — sometimes treated like a smartphone depending on use] | 19 % | — |
 
-[src: data/diwana_tariffs.json + trade.gov + agenceecofin.com (décret 2017 effet 1er janv 2018)]
+[src: `data/diwana_tariffs.json` + trade.gov + agenceecofin.com (decree of 2017, effective 1 January 2018)]
 
-> Ces tarifs sont indicatifs. Le tarif officiel à jour est sur **douane.gov.tn/tarif-douanier/** — toujours vérifier avant commande à fort enjeu.
+> These tariffs are indicative. The up-to-date official tariff is at **douane.gov.tn/tarif-douanier/** — always check before placing a high-stakes order.
 
-## Procédure d'importation
+## Import procedure
 
-### Mode 1 — Colis postal / express (DHL, FedEx, La Poste)
+### Mode 1 — Postal / express parcel (DHL, FedEx, La Poste)
 
-- Le transporteur établit la **déclaration en douane** pour vous (avec frais d'établissement de 30-80 DT typiquement)
-- Vous payez douanes + TVA + frais transporteur à la livraison
-- **Délai dédouanement** : 2-15 jours selon transporteur et complexité
+- The carrier files the **customs declaration** for you (typical handling fee 30–80 TND).
+- You pay duty + VAT + carrier fees at delivery.
+- **Clearance time:** 2–15 days depending on carrier and complexity.
 
-### Mode 2 — Importation directe (commande de l'étranger)
+### Mode 2 — Direct import (you order from abroad yourself)
 
-- Engagement d'un **transitaire en douane** agréé
-- Déclaration sur SINDA (système intégré douane)
-- Coût transitaire : 100-300 DT par dossier
-- Adapté pour matériel professionnel cher
+- Hire a licensed **customs broker** (*transitaire*).
+- Declaration in SINDA (the customs information system).
+- Broker fee: 100–300 TND per file.
+- Best fit for expensive professional gear.
 
-### Mode 3 — Achat lors d'un voyage (ramené par voyageur)
+### Mode 3 — Bringing it back from a trip
 
-- **Tolérances pour usage personnel** existent mais sont limitées
-- Effets personnels usagés : tolérance large
-- Matériel neuf : tolérance ~200-300 EUR équivalent
-- Au-delà : déclaration et droits applicables
+- **Personal-use tolerances** exist but are limited.
+- Used personal effects: wide tolerance.
+- New equipment: tolerance around 200–300 EUR equivalent.
+- Beyond that: declaration and duties apply.
 
-[REQUIRES MANUAL LEGAL VERIFICATION: seuils exacts effets personnels 2026 — varient selon mode de transport et durée séjour étranger]
+[REQUIRES MANUAL LEGAL VERIFICATION: exact 2026 personal-effects thresholds — they vary with transport mode and time spent abroad]
 
-## Exonérations possibles
+## Possible exemptions
 
-### Société totalement exportatrice (Code Investissement 2016-71)
+### Fully exporting company (Investment Code 2016-71)
 
-- Exonération droits de douane + suspension TVA sur équipements professionnels
-- Conditions : statut "totalement exportatrice" (>X% du CA en export — [REQUIRES VERIFICATION: seuil exact 2026])
-- Procédure : agrément API (Agence Promotion Industrie)
-- Réservé aux SUARL/SARL — patente non éligible
+- Customs duty exemption + VAT suspension on professional equipment.
+- Conditions: official "fully exporting" status (more than X% of revenue from export — [REQUIRES VERIFICATION: exact 2026 threshold]).
+- Procedure: API (*Agence de Promotion de l'Industrie*) approval.
+- For SUARL / SARL only — a patente is not eligible.
 
-### Régimes douaniers économiques (RDE)
+### Economic customs regimes (RDE)
 
-- **Admission temporaire** (AT) : import sans droits si réexport sous 6-24 mois
-- **Perfectionnement actif** : import matières premières pour transformation et réexport
-- Utile pour des cas spécifiques (prestations confiées avec matériel fourni)
+- **Temporary admission (AT):** import without duty if re-exported within 6–24 months.
+- **Inward processing:** import raw materials, transform, re-export.
+- Useful for specific cases (e.g. work with equipment supplied by the client).
 
-## Restrictions BCT 2026-04 — interaction critique ⚠️
+## BCT 2026-04 restrictions — critical overlap ⚠️
 
-[src: bct_circulars.json + bct-circulaires.md]
+[src: `bct_circulars.json` + `bct-circulaires.md`]
 
-La **Circulaire BCT 2026-04** restreint l'accès aux devises pour l'importation de **produits non prioritaires**. Concrètement :
+**BCT Circular 2026-04** restricts access to foreign currency for imports of "non-priority" products. In concrete terms:
 
-- Douane peut autoriser l'import → MAIS banque peut refuser le transfert international
-- Conséquence : impossibilité de payer le fournisseur étranger via canal bancaire officiel
-- Workarounds (légaux) : utilisation de carte technologique (sous plafond), paiement via PPR Devises déjà alimenté, ou attendre allocation devises
+- Customs may allow the import → BUT the bank may refuse the international transfer.
+- Consequence: you cannot pay the foreign supplier through the official banking channel.
+- Legal workarounds: pay with the technological card (within its annual cap), pay from an already-funded PPR Devises account, or wait for a foreign-currency allocation.
 
-**Avant tout import > 500 EUR de matériel tech**, vérifier :
-1. Le HS code de l'item
-2. La liste annexée à la Circulaire 2026-04
-3. Le solde de votre carte technologique (plafond annuel)
-4. Le solde de votre PPR Devises
+**Before any tech-equipment import above 500 EUR**, check:
+1. The HS code of the item.
+2. The annex of Circular 2026-04.
+3. Your technological-card balance (annual cap).
+4. Your PPR Devises balance.
+
+> Note: the December 2025 forex announcement does NOT change this for imports. Until the application decrees are gazetted, Circular 2026-04 still gates your access to foreign currency for "non-priority" imports.
 
 ## Sources
 
 - `data/sources.json` → `douane-tarif`, `ict-duty-20pct-2018`, `trade-gov-tunisia-tariffs`, `thd-dedouanement-tic`, `ngp-douane-tunisie`, `bct-cir-2026-04`
-- `data/diwana_tariffs.json` → schéma structuré complet
-- `bct-shield/references/bct-circulaires.md` (interaction BCT)
+- `data/diwana_tariffs.json` → full structured schema
+- `bct-shield/references/bct-circulaires.md` (BCT interaction)

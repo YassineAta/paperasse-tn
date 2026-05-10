@@ -1,91 +1,91 @@
-# Régime Forfaitaire — éligibilité, calcul, basculement
+# Forfaitaire regime — eligibility, calculation, switching
 
-## Qui est éligible ?
+## Who can use it?
 
 [src: jibaya.tn — Note Commune N°27 + swiver.io/blog/regime-forfaitaire-tunisie]
 
-- **Personnes physiques** exerçant une activité commerciale, industrielle, artisanale ou de services.
-- **Plafond CA** :
-  - **100 000 DT/an** : commercial, industriel, artisanal
-  - **50 000 DT/an** : services (dev, conseil, professions libérales non réglementées)
-- **Non éligibles** :
-  - Sociétés (SUARL, SARL, etc.) → IS obligatoire
-  - Professions réglementées (avocats, médecins, experts-comptables) → barème spécifique
-  - Importateurs / exportateurs systématiques
-  - Activités exclues par la liste (à vérifier annuellement)
+- **Individuals** running a commercial, industrial, craft, or service activity.
+- **Revenue cap:**
+  - **100 000 TND/year**: commercial, industrial, craft
+  - **50 000 TND/year**: services (dev, consulting, unregulated freelance professions)
+- **Not eligible:**
+  - Companies (SUARL, SARL, etc.) → IS is mandatory
+  - Regulated professions (lawyers, doctors, expert-accountants) → specific scale
+  - Systematic importers / exporters
+  - Activities on the exclusion list (review annually)
 
-> ⚠️ Plafonds **inchangés depuis 2012** — non révisés à l'inflation. La LF 2026 introduit une réforme paramétrique (forfaits fixes 4-5k DT) mais ne relève pas les plafonds. [src: lapresse.tn/2025/09/14/tribune-quand-la-fiscalite-exclut-au-lieu-dinclure]
+> ⚠️ The caps have **not changed since 2012** — they have not been indexed to inflation. The 2026 Finance Law introduces a parametric reform (fixed 4–5k TND flat amounts) but does not raise the caps. [src: lapresse.tn/2025/09/14/tribune-quand-la-fiscalite-exclut-au-lieu-dinclure]
 
-## Calcul du forfait — règles avant LF 2026
+## How to compute the forfait — pre-2026 Finance Law rules
 
-| CA annuel | Imposition |
+| Annual revenue | Tax |
 |---|---|
-| ≤ 10 000 DT | **100 DT/an** (zone rurale, hors municipalité) ou **200 DT/an** (zone urbaine) |
-| 10 001 – 100 000 DT (commercial/artisanal) | **3 % du CA** libératoire de l'IRPP |
-| 10 001 – 50 000 DT (services) | **3 % du CA** libératoire |
+| ≤ 10 000 TND | **100 TND/year** (rural, outside the municipality) or **200 TND/year** (urban) |
+| 10 001 – 100 000 TND (commercial / craft) | **3% of revenue**, replacing IRPP |
+| 10 001 – 50 000 TND (services) | **3% of revenue**, replacing IRPP |
 
-## Réforme LF 2026
+## 2026 Finance Law reform
 
 [src: businessnews.com.tn/2025/12/16 + sources.json id `lf-2026-forfaitaire-reform`]
 
-- Forfaits **fixes** entre **4 000 et 5 000 DT/an** selon nature d'activité.
-- **Réduction de 50%** pour activités en zone rurale.
-- Maintien des plafonds de CA pour éligibilité.
+- **Flat** forfaits between **4 000 and 5 000 TND/year** depending on the activity type.
+- **50% reduction** for activities in rural areas.
+- Revenue caps for eligibility remain the same.
 
-[REQUIRES MANUAL LEGAL VERIFICATION: nomenclature exacte des activités et leur tranche forfaitaire LF 2026 — consulter texte loi publié JORT 2025/2026 et Note Commune DGI qui en découle]
+[REQUIRES MANUAL LEGAL VERIFICATION: exact nomenclature of activities and their forfait bracket under 2026 Finance Law — consult the law published in the JORT 2025/2026 and the related DGI Note Commune]
 
-## Obligations comptables — régime forfaitaire
+## Accounting duties — forfaitaire regime
 
-Minimales mais existantes :
-1. **Registre des recettes** chronologique (papier ou électronique) — facture par facture
-2. **Conservation des factures émises** (10 ans)
-3. **Déclaration annuelle simplifiée** auprès du BCI
-4. **Pas de TVA à collecter** (non assujetti) — mais aussi **pas de TVA à déduire** sur achats
+Minimal but real:
+1. **Chronological revenue register** (paper or electronic) — invoice by invoice.
+2. **Keep issued invoices** for 10 years.
+3. **Simplified annual declaration** to the BCI.
+4. **No VAT to collect** (you are not VAT-registered) — but **no VAT to deduct** on your purchases either.
 
-## Avantages / Inconvénients
+## Pros and cons
 
-### Avantages
-- Simplicité absolue
-- Coût comptable nul ou minimal
-- Pas de TVA, pas de retenues, pas d'acomptes
-- Pas de bilan, pas de liasse fiscale
+### Pros
+- Absolute simplicity.
+- Zero or near-zero accounting cost.
+- No VAT, no withholding, no advance payments.
+- No balance sheet, no tax bundle.
 
-### Inconvénients
-- **CA plafonné** → bloque la croissance
-- **Pas de TVA déductible** → coût des achats pros plus élevé
-- **Image professionnelle** : certains clients B2B refusent les factures forfaitaires sans TVA
-- **Pas d'option export 0% utilisable** (puisque pas de TVA)
-- **Patrimoine personnel exposé** (statut patente)
+### Cons
+- **Revenue cap** → blocks growth.
+- **No deductible VAT** → professional purchases are more expensive in net terms.
+- **Professional image:** some B2B clients refuse invoices that have no VAT.
+- **No usable 0% export option** (because there is no VAT in the first place).
+- **Personal assets exposed** (you are still on patente status).
 
-## Quand basculer vers le réel ?
+## When to switch to real
 
-Triggers :
-1. CA approche ou dépasse le plafond → bascule **obligatoire**
-2. Clients exigent une facture avec TVA déductible → option **volontaire** vers réel
-3. Achats professionnels importants (laptop, logiciels) → la déduction TVA 19% peut justifier le réel
-4. Activité d'export servies > 50% du CA → meilleur cadre via SUARL réel (TVA 0% + récupération TVA achats)
+Triggers:
+1. Revenue approaching or exceeding the cap → switch is **mandatory**.
+2. Clients demand an invoice with deductible VAT → **voluntary** option to real.
+3. Significant professional purchases (laptop, software) → the 19% VAT deduction can justify going real.
+4. Service exports > 50% of revenue → better framed by a SUARL on real (VAT 0% on exports + recoverable VAT on purchases).
 
-### Bascule régime forfaitaire → réel
+### Switching forfaitaire → real
 
-- **Option** déclarée auprès du BCI avant le 1er avril de l'année d'application
-- **Bascule obligatoire** dès dépassement du plafond CA (constatée à l'IRPP N+1)
-- Pas de retour arrière facile : option du réel généralement **irrévocable** pendant plusieurs années [REQUIRES MANUAL LEGAL VERIFICATION: durée verrouillage 2026]
+- **Option** declared with the BCI before 1 April of the year of application.
+- **Mandatory switch** as soon as you exceed the revenue cap (detected at IRPP filing N+1).
+- The path back is hard: the real-regime option is usually **locked in** for several years [REQUIRES MANUAL LEGAL VERIFICATION: 2026 lock-in duration].
 
-## Cas pratique dev freelance — décision
+## Practical case — freelance dev decision
 
-**Profil** : Dev React, CA projeté 40 000 DT/an (services), célibataire, achète 3 000 DT/an d'outils (laptop, JetBrains, Figma).
+**Profile:** React dev, projected revenue 40 000 TND/year (services), single, spends 3 000 TND/year on tools (laptop, JetBrains, Figma).
 
-| Option | Coût annuel total | Risque |
+| Option | Total annual cost | Risk |
 |---|---|---|
-| Patente forfaitaire | 3% × 40k = **1 200 DT** | Patrimoine exposé, pas de TVA récupérable sur 3k achats |
-| Patente réel | IRPP barème ≈ 8-10k DT + CNSS Classe 1 (1.8k) + comptable (1k) = **~11-13k DT** | Patrimoine exposé, mais TVA déductible 570 DT |
-| SUARL réel | IS 20% × ~25k bénéfice = 5k + CNSS gérant + comptable + frais constit (amortis) = **~8-10k DT/an** | Patrimoine protégé, TVA déductible, image pro |
+| Patente forfaitaire | 3% × 40k = **1 200 TND** | Personal assets exposed, no recoverable VAT on the 3k of purchases |
+| Patente real | IRPP scale ≈ 8–10k TND + CNSS Class 1 (1.8k) + accountant (1k) = **~11–13k TND** | Personal assets still exposed, but 570 TND of VAT becomes deductible |
+| SUARL real | IS 20% × ~25k profit = 5k + manager CNSS + accountant + amortized setup costs = **~8–10k TND/year** | Personal assets protected, deductible VAT, stronger B2B image |
 
-> **Décision optimale** à ce niveau de CA : **patente forfaitaire**, sauf si risque litige élevé ou besoin image B2B forte → alors SUARL malgré le coût.
+> **Optimal decision at this revenue level:** **patente forfaitaire**, unless the litigation risk is high or the B2B image need is strong → in that case SUARL despite the cost.
 
 ## Sources
 
 - `data/sources.json` → `regime-forfaitaire-conditions`, `lf-2026-forfaitaire-reform`
 - `data/irpp_brackets.json` → section `regime_forfaitaire`
-- `patente.md` (statut juridique)
-- `irpp.md` (alternative régime réel)
+- `patente.md` (legal status)
+- `irpp.md` (real-regime alternative)

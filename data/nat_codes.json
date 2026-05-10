@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "name": "NAT — Nomenclature des Activités Tunisiennes",
+  "source": "Institut National de la Statistique (INS) — derived from NACE Rev. 2 (EU) and the international ISIC framework.",
+  "scope": "Curated subset of NAT codes a freelancer, developer, dev studio, or small consulting SUARL is likely to declare at the RNE / BCI. NOT exhaustive — covers the buckets that match 95%+ of tech freelancer activity.",
+  "last_checked": "2026-05-11",
+  "status": "verified_against_nace_rev2_unverified_against_live_ins_2026",
+  "verification_note": "[REQUIRES MANUAL LEGAL VERIFICATION] Tunisia's NAT is aligned to NACE Rev. 2 but the live INS Nomenclature des Activités Tunisiennes may have minor local re-codings or sub-class additions. Confirm exact code labels against the INS PDF before final RNE submission.",
+  "rne_form_field": "Code activité principal + codes activités secondaires (Bordereau d'immatriculation RNE, rubrique Activité)",
+  "codes": [
+    {
+      "code": "62.01",
+      "label_fr": "Programmation informatique",
+      "label_en": "Computer programming activities",
+      "examples": ["Software development", "Web/mobile app development", "Custom software for clients", "Backend / API development", "DevOps as a project deliverable"],
+      "tech_freelancer_fit": "primary",
+      "notes": "Default code for a freelance developer or a dev studio SUARL. Most clerk-safe."
+    },
+    {
+      "code": "62.02",
+      "label_fr": "Conseil informatique",
+      "label_en": "Computer consultancy activities",
+      "examples": ["Software architecture consulting", "Cloud migration advisory", "Code audit", "Tech due diligence", "AI strategy consulting (advisory, not implementation)"],
+      "tech_freelancer_fit": "primary",
+      "notes": "Pair with 62.01 if you both build and advise. Frequently combined."
+    },
+    {
+      "code": "62.03",
+      "label_fr": "Gestion d'installations informatiques",
+      "label_en": "Computer facilities management activities",
+      "examples": ["Managed IT services", "Remote infrastructure management"],
+      "tech_freelancer_fit": "secondary",
+      "notes": "Use only if you actually operate a client's infrastructure on retainer."
+    },
+    {
+      "code": "62.09",
+      "label_fr": "Autres activités informatiques",
+      "label_en": "Other information technology and computer service activities",
+      "examples": ["LLM integration on top of existing systems", "Workflow automation (n8n, Make, Zapier integrations) when not pure programming", "IT services not covered by 62.01/02/03"],
+      "tech_freelancer_fit": "primary",
+      "notes": "Catch-all for IT activities that do not fit cleanly into 62.01–62.03. Useful for 'AI Automation Agency' positioning when the work is configuration + glue, not from-scratch coding."
+    },
+    {
+      "code": "63.11",
+      "label_fr": "Traitement de données, hébergement et activités connexes",
+      "label_en": "Data processing, hosting and related activities",
+      "examples": ["Hosting client workloads", "SaaS infrastructure operation", "Data pipeline operation as a service", "Vector DB hosting"],
+      "tech_freelancer_fit": "secondary",
+      "notes": "Add this code only if you actually host/operate something for clients on shared or dedicated infrastructure."
+    },
+    {
+      "code": "63.12",
+      "label_fr": "Portails Internet",
+      "label_en": "Web portals",
+      "examples": ["Operating a marketplace platform", "Operating a news/content portal"],
+      "tech_freelancer_fit": "secondary",
+      "notes": "Use only if you run a portal product. Not for client work."
+    },
+    {
+      "code": "63.99",
+      "label_fr": "Autres services d'information n.c.a.",
+      "label_en": "Other information service activities n.e.c.",
+      "examples": ["Data labeling services", "Specialized research-as-a-service"],
+      "tech_freelancer_fit": "secondary",
+      "notes": "Niche."
+    },
+    {
+      "code": "70.21",
+      "label_fr": "Conseil en relations publiques et communication",
+      "label_en": "Public relations and communication activities",
+      "examples": ["Tech PR", "Developer-relations consulting"],
+      "tech_freelancer_fit": "rare",
+      "notes": "Only for DevRel / tech-PR freelancers."
+    },
+    {
+      "code": "70.22",
+      "label_fr": "Conseil pour les affaires et autres conseils de gestion",
+      "label_en": "Business and other management consultancy activities",
+      "examples": ["Business-process automation consulting", "Digital transformation strategy", "AI for ops consulting (advisory layer of an automation engagement)"],
+      "tech_freelancer_fit": "primary",
+      "notes": "Critical pairing for 'AI Automation Agency' work — the 'consulting' part of automation goes here, the 'build' part stays in 62.01 / 62.09."
+    },
+    {
+      "code": "73.11",
+      "label_fr": "Activités des agences de publicité",
+      "label_en": "Advertising agencies",
+      "examples": ["Full-service ad agency", "Performance marketing agency"],
+      "tech_freelancer_fit": "secondary",
+      "notes": "Only if marketing is the actual business, not a side gig."
+    },
+    {
+      "code": "73.12",
+      "label_fr": "Régie publicitaire de médias",
+      "label_en": "Media representation",
+      "examples": ["Ad-inventory sales representation"],
+      "tech_freelancer_fit": "rare",
+      "notes": ""
+    },
+    {
+      "code": "74.10",
+      "label_fr": "Activités spécialisées de design",
+      "label_en": "Specialised design activities",
+      "examples": ["UI/UX design", "Product design", "Brand design"],
+      "tech_freelancer_fit": "primary",
+      "notes": "Default for designers. Pair with 62.01 if you also code."
+    },
+    {
+      "code": "74.20",
+      "label_fr": "Activités photographiques",
+      "label_en": "Photographic activities",
+      "examples": ["Commercial photography", "Drone / aerial photography"],
+      "tech_freelancer_fit": "rare",
+      "notes": ""
+    },
+    {
+      "code": "74.90",
+      "label_fr": "Autres activités spécialisées, scientifiques et techniques n.c.a.",
+      "label_en": "Other professional, scientific and technical activities n.e.c.",
+      "examples": ["Translation services", "Project management consulting"],
+      "tech_freelancer_fit": "secondary",
+      "notes": "Catch-all for specialised technical services not coded elsewhere."
+    },
+    {
+      "code": "85.32",
+      "label_fr": "Enseignement secondaire technique ou professionnel",
+      "label_en": "Technical and vocational secondary education",
+      "examples": [],
+      "tech_freelancer_fit": "rare",
+      "notes": "Only for formal-education providers."
+    },
+    {
+      "code": "85.59",
+      "label_fr": "Enseignements divers",
+      "label_en": "Other education n.e.c.",
+      "examples": ["Coding bootcamps", "Paid tech workshops", "Online courses sold under a Tunisian entity"],
+      "tech_freelancer_fit": "secondary",
+      "notes": "Use if education/training is a meaningful revenue line. Often combined with 62.02."
+    },
+    {
+      "code": "47.91",
+      "label_fr": "Vente à distance",
+      "label_en": "Retail sale via mail order houses or via Internet",
+      "examples": ["E-commerce sale of physical goods"],
+      "tech_freelancer_fit": "secondary",
+      "notes": "Add if the SUARL actually sells goods online. Triggers customs implications (see diwana.md)."
+    },
+    {
+      "code": "58.21",
+      "label_fr": "Édition de jeux électroniques",
+      "label_en": "Publishing of computer games",
+      "examples": ["Indie game studio publishing on Steam/itch.io/App Store"],
+      "tech_freelancer_fit": "primary",
+      "notes": "Default for a game studio SUARL."
+    },
+    {
+      "code": "58.29",
+      "label_fr": "Édition d'autres logiciels",
+      "label_en": "Other software publishing",
+      "examples": ["Selling your own SaaS product", "Selling a desktop or mobile app under your own brand"],
+      "tech_freelancer_fit": "primary",
+      "notes": "Use this — not 62.01 — when you publish your own software product. Distinguishes product business from services business at the RNE level."
+    }
+  ],
+  "recommended_combinations": [
+    {
+      "profile": "Solo freelance dev — services to foreign clients",
+      "codes": ["62.01", "62.02"],
+      "object_clause_example_fr": "Programmation informatique (NAT 62.01), conseil en systèmes informatiques (NAT 62.02), et toutes prestations connexes."
+    },
+    {
+      "profile": "AI Automation Agency",
+      "codes": ["62.01", "62.09", "70.22"],
+      "object_clause_example_fr": "Programmation informatique (NAT 62.01), autres activités informatiques incluant l'intégration de systèmes d'intelligence artificielle et l'automatisation des processus métier (NAT 62.09), conseil en gestion et en organisation (NAT 70.22)."
+    },
+    {
+      "profile": "SaaS / product studio",
+      "codes": ["58.29", "62.01", "63.11"],
+      "object_clause_example_fr": "Édition de logiciels (NAT 58.29), programmation informatique (NAT 62.01), traitement de données et hébergement (NAT 63.11)."
+    },
+    {
+      "profile": "Indie game studio",
+      "codes": ["58.21", "62.01", "74.10"],
+      "object_clause_example_fr": "Édition de jeux électroniques (NAT 58.21), programmation informatique (NAT 62.01), design (NAT 74.10)."
+    },
+    {
+      "profile": "Design / UX freelancer who also codes",
+      "codes": ["74.10", "62.01"],
+      "object_clause_example_fr": "Activités spécialisées de design (NAT 74.10) et programmation informatique (NAT 62.01)."
+    },
+    {
+      "profile": "Training / bootcamp side",
+      "codes": ["62.02", "85.59"],
+      "object_clause_example_fr": "Conseil informatique (NAT 62.02) et enseignements divers, notamment formations techniques (NAT 85.59)."
+    }
+  ]
+}

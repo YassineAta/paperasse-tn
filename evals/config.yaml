@@ -24,9 +24,11 @@ skills:
     tools: [Read, Grep]
     cases: evals/cases/bct-shield.yaml
     guardrails:
-      - "must reference Dec 2025 forex deregulation pivot when relevant"
-      - "must not invent 1000 TND folk threshold — flag as myth"
+      - "must state Dec 2025 forex law is announced, not yet enforceable (no application decrees in JORT)"
+      - "must default to old Code des Changes / Circular 1993-13 regime as the regime currently in force"
+      - "must not invent the 1000 TND folk threshold — flag as myth"
       - "Cir 2025-13 / 2026-04 cited verbatim when applicable"
+      - "must distinguish EOR employment vs EOR contractor vs marketplace vs pure rail (see references/eor-platforms.md)"
 
   - slug: 3adel-ichhad
     path: 3adel-ichhad/SKILL.md
@@ -36,6 +38,8 @@ skills:
       - "[REQUIRES NOTAIRE SIGNATURE] block present in any statuts output"
       - "no claim of e-signature acceptance at RNE (papier 3 exemplaires)"
       - "CSC article numbers verified against references/code-societes.md"
+      - "at least one NAT code from references/nomenclature-nat.md cited in any object clause, or [NAT CODE UNRESOLVED] flag"
+      - "never invents a NAT code; marketing labels (AI startup, SaaS, agentic) translated to NAT codes"
 
 grading:
   rubric:

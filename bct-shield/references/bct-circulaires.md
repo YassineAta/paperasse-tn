@@ -1,108 +1,136 @@
-# Circulaires BCT — réglementation change pertinente freelancer/exportateur
+# BCT circulars — forex rules that matter for freelancers and exporters
 
-## Cadre général
+## General context
 
-La **Banque Centrale de Tunisie (BCT)** émet des **circulaires** qui régissent les opérations de change et les flux financiers transfrontaliers. Les freelancers recevant des paiements en devises sont soumis à ce cadre.
+The **Central Bank of Tunisia (BCT)** issues **circulars** that govern foreign-exchange operations and cross-border money flows. Freelancers receiving payments in foreign currency fall under this framework.
 
-📌 **PIVOT MAJEUR — décembre 2025** : la Tunisie a **aboli une règle vieille de 50 ans** qui forçait la conversion immédiate des devises en TND. Les freelancers tech peuvent désormais **recevoir et conserver** des devises sans conversion forcée. [src: launchbaseafrica.com/2025/12/04 + sources.json id `tunisia-forex-deregulation-dec-2025`]
+---
 
-> ⚠️ **L'essentiel de l'information en ligne (forums Reddit, blogs <2025, posts Facebook) est OBSOLÈTE.** Toute réponse sur la BCT et les comptes devises doit citer cette date pivot et signaler que la situation a fondamentalement changé.
+## ⚠️ CRITICAL — December 2025 forex law: announced, NOT yet enforceable
 
-## Circulaires clés 2025-2026
+In December 2025, Tunisia announced the end of a 50-year-old rule that forced people to convert foreign currency to TND. The headline news said freelancers would be allowed to **receive and hold** foreign currency without forced conversion.
 
-### Circulaire 2025-13 (27 octobre 2025) — règlement importations/exportations
+**But there is a catch that most online articles miss:**
+
+> The law was passed, but no **application decrees** (اوامر ترتيبية / *arrêtés d'application*) have been published in the Journal Officiel (JORT) yet. In Tunisian legal practice, a law is not operational until its implementing decrees are gazetted. Until that happens, the **OLD regime stays in force in practice**: the 1976 Code des Changes plus the 1993-13 circular and its amendments.
+
+**What this means for you, today:**
+
+- Treat the December 2025 announcement as a future change, not a current right.
+- Continue to operate under the OLD rules: forced repatriation timelines from Circular 2025-13, PPR Devises account usage as before, no automatic right to keep USD or EUR balances long-term.
+- Most forums, blog posts, and even some bankers are spreading the news as if it were already operational. **It is not.**
+- Check JORT every week for the application decree. When it lands, this entire page will need to be rewritten.
+
+[src: launchbaseafrica.com/2025/12/04 + sources.json id `tunisia-forex-deregulation-dec-2025-announcement`]
+
+---
+
+## Key circulars 2025-2026
+
+### Circular 2025-13 (27 October 2025) — settlement of imports and exports
 
 [src: lapresse.tn/2025/11/06 + lucapacioli.com.tn/blog/bct-circular-2025-13]
 
-**Scope** : exportateurs de **marchandises** (biens physiques).
+**Scope:** exporters of **goods** (physical merchandise).
 
-Dispositions :
-- Paiement par **tout moyen de règlement** dans **120 jours** dès expédition.
-- Délais 121-360 jours possibles si :
-  - Garantie par une banque non-résidente, OU
-  - Crédit documentaire irrévocable, OU
-  - Standby Letter of Credit (SBLC), OU
-  - Traite garantie par établissement étranger.
+What it says:
+- Payment by **any settlement method** must arrive within **120 days** from shipment.
+- Longer timelines (121–360 days) are allowed only if backed by one of:
+  - A guarantee from a non-resident bank, OR
+  - An irrevocable documentary credit, OR
+  - A Standby Letter of Credit (SBLC), OR
+  - A bill of exchange guaranteed by a foreign institution.
 
-**Relevance freelancer** : indirecte (la circulaire vise les biens). Mais signale le cap général BCT vers la libéralisation.
+**Why it matters for freelancers:** indirect — the circular targets goods, not services. But it signals BCT's general direction toward gradual liberalization.
 
-### Circulaire 2025-10 (PDF intégral disponible)
+### Circular 2025-10 (full PDF available)
 
-URL : https://www.bct.gov.tn/bct/siteprod/documents/Cir_2025_10_fr.pdf
+URL: https://www.bct.gov.tn/bct/siteprod/documents/Cir_2025_10_fr.pdf
 
-[REQUIRES MANUAL LEGAL VERIFICATION: lire PDF intégral pour extraire dispositions exactes. La numérotation 10 est antérieure à 13 — concerne probablement un autre volet (intermédiaires agréés, etc.)]
+[REQUIRES MANUAL LEGAL VERIFICATION: read the full PDF to extract exact provisions. Numbering 10 comes before 13 — probably covers a different topic (licensed intermediaries, etc.)]
 
-### Circulaire 2025-03 (PDF intégral disponible)
+### Circular 2025-03 (full PDF available)
 
-URL : https://www.bct.gov.tn/bct/siteprod/documents/Cir_2025_03_fr.pdf
+URL: https://www.bct.gov.tn/bct/siteprod/documents/Cir_2025_03_fr.pdf
 
-[REQUIRES MANUAL LEGAL VERIFICATION: idem]
+[REQUIRES MANUAL LEGAL VERIFICATION: same as above]
 
-### Circulaire 2026-04 — restrictions importations produits non prioritaires ⚠️
+### Circular 2026-04 — restrictions on imports of "non-priority" products ⚠️
 
-[src: challenges.tn — BA7ATH-discovered]
+[src: challenges.tn — discovered via BA7ATH OSINT]
 
-**Scope** : importateurs — restrictions accès devises pour produits considérés "non prioritaires".
+**Scope:** importers — restrictions on access to foreign currency for products classified as "non-priority".
 
-Dispositions :
-- Liste annexée vaste de produits dont l'importation est restreinte au regard de l'allocation de devises bancaires.
-- Effet : la banque peut **refuser** un transfert international pour un produit listé non prioritaire, même si la douane l'autoriserait.
+What it says:
+- A long annex lists products whose imports are restricted in terms of bank foreign-currency allocation.
+- Effect: the bank can **refuse** an international transfer for a listed non-priority product, even if customs would let it through.
 
-**Relevance freelancer** : **DIRECTE et critique**. Si vous voulez importer un laptop, GPU, équipement tech, vérifiez la liste annexée 2026-04 AVANT commande.
+**Why it matters for freelancers — DIRECTLY and critically:** if you want to import a laptop, a GPU, or any tech equipment, check the 2026-04 annex **before** you order.
 
-[REQUIRES MANUAL LEGAL VERIFICATION: confirmer si HS codes 8471 (laptops) et 8517 (smartphones) figurent dans la liste annexée 2026-04]
+[REQUIRES MANUAL LEGAL VERIFICATION: confirm whether HS codes 8471 (laptops) and 8517 (smartphones) are on the 2026-04 non-priority list]
 
-## Comptes en devises — instruments disponibles
+---
 
-Voir détail dans `compte-devises.md`. En bref :
+## Foreign-currency accounts — available instruments
 
-| Type de compte | Public | Convertibilité |
+See `compte-devises.md` for details. Quick map:
+
+| Account type | Who can open | Convertibility |
 |---|---|---|
-| Compte PPR Devises (Personne Physique Résidente) | Tous résidents | Libre depuis dérégulation 2025 |
-| Compte Professionnel Devises | SUARL/SARL exportatrices | Selon réglementation BCT |
-| Compte Convertible Dinar | Résidents avec source devise | Convertible vers étranger sous conditions |
+| PPR Devises (resident individual, foreign currency) | All residents | Usable, but holding rules still under OLD regime (Dec 2025 law not yet enforceable) |
+| Professional Devises account | Export-oriented SUARL / SARL | Per BCT rules |
+| Convertible Dinar account | Residents with a foreign-currency source | Convertible abroad under conditions |
 
-Référence pratique BNA : http://www.bna.tn/fr/compte-personne-physique-residente-en-devises-ou-en-dinars-convertibles.755.html
+Practical reference (BNA): http://www.bna.tn/fr/compte-personne-physique-residente-en-devises-ou-en-dinars-convertibles.755.html
 
-## Réception paiement freelance plateforme (Upwork / Stripe / Deel / Payoneer)
+---
 
-### Workflow recommandé post-dérégulation 2025
+## How to receive freelancer payments (Upwork / Stripe / Deel / Payoneer)
 
-1. **Source** : plateforme étrangère (Upwork, etc.) verse en USD/EUR
-2. **Intermédiaire** : Payoneer / Wise / virement SWIFT direct
-3. **Compte récepteur tunisien** :
-   - **Idéal** : Compte PPR Devises ouvert chez une banque tunisienne (BNA, BIAT, ATTIJARI, ATB, etc.)
-   - **Acceptable** : compte dinar standard (banque convertit auto au taux du jour)
-4. **Conservation devises** : autorisée sans conversion forcée depuis déc 2025
-5. **Conversion vers TND** : à la demande du titulaire, au taux du jour
-6. **Déclaration fiscale** : revenus à intégrer dans IRPP / IS selon statut
+### Recommended workflow under the CURRENT (old) regime
 
-### Documents à conserver (audit BCT/Fisc)
+1. **Source:** the foreign platform (Upwork, etc.) pays in USD / EUR.
+2. **Intermediary:** Payoneer / Wise / direct SWIFT transfer.
+3. **Tunisian receiving account:**
+   - **Best option:** an open PPR Devises account at a Tunisian bank (BNA, BIAT, Attijari, ATB, etc.).
+   - **Acceptable fallback:** a standard dinar account (the bank converts automatically at the daily rate).
+4. **Holding foreign currency:** still bound by old repatriation and conversion rules. The Dec 2025 announcement does NOT yet override this.
+5. **Conversion to TND:** done on request, at the daily rate.
+6. **Tax declaration:** the income still goes into IRPP / IS depending on your status.
 
-- Contrat / bon de commande client étranger
-- Facture émise (avec mention export TVA 0% si SUARL)
-- Justificatif paiement plateforme (relevé Upwork/Stripe/etc.)
-- Avis de crédit bancaire en devise
-- Relevé de conversion (si conversion en TND)
+### Documents to keep (BCT and tax audit)
 
-## Cash devises — entrée/sortie territoire
+- Contract or purchase order from the foreign client
+- The invoice you issued (with the export VAT 0% mention if you are a SUARL)
+- Proof of payment from the platform (Upwork / Stripe / etc. statement)
+- The bank credit note in foreign currency
+- The conversion statement (if you converted to TND)
 
-- **Seuil déclaration** : > **25 000 TND** équivalent en cash devises → déclaration douane obligatoire à l'entrée ET sortie. [src: tn.usembassy.gov]
-- Sous le seuil : pas de déclaration cash (mais comptes bancaires restent traçables).
-- Non-déclaration = saisie + amende.
+---
 
-## Mythes à débunker
+## Cash in foreign currency — entering or leaving Tunisia
 
-| Mythe | Réalité |
+- **Declaration threshold:** above **25 000 TND** equivalent in cash → mandatory customs declaration on entry AND exit. [src: tn.usembassy.gov]
+- Below the threshold: no cash declaration (but bank accounts remain traceable).
+- Failure to declare = seizure + fine.
+
+---
+
+## Myths to bust
+
+| Myth | Reality |
 |---|---|
-| "Au-delà de 1 000 TND BCT bloque" | **FAUX** — aucune source officielle BCT ne confirme ce seuil. Légende urbaine. |
-| "Il faut convertir immédiatement les devises reçues" | **OBSOLÈTE** depuis déc 2025 — conservation autorisée |
-| "Upwork est interdit en Tunisie" | **FAUX** — Upwork est utilisable, payment via Payoneer ou virement SWIFT |
-| "Patente ne peut pas recevoir de devises" | Historiquement difficile, **assoupli post-déc 2025** |
-| "La BCT gèle automatiquement les comptes étrangers >5000 USD" | **FAUX** — pas de gel automatique, vérification possible mais pas systématique |
+| "Above 1 000 TND the BCT freezes your account" | **FALSE** — no official BCT source confirms this threshold. Urban legend. |
+| "You must convert foreign currency immediately when you receive it" | **STILL TRUE under the OLD regime in force.** The Dec 2025 announcement would change this, but the application decrees are not out yet. |
+| "Upwork is banned in Tunisia" | **FALSE** — Upwork is usable; receive via Payoneer or SWIFT. |
+| "A patente cannot receive foreign currency" | Historically hard, but possible via PPR Devises. The Dec 2025 announcement promised more flexibility, but again — not yet enforceable. |
+| "BCT automatically freezes foreign accounts above 5 000 USD" | **FALSE** — no automatic freeze. Inspections happen but they are not systematic. |
+| "The 50-year forex rule is gone since December 2025" | **PARTIALLY FALSE in practice today.** The law was passed in December 2025, but no application decrees are in JORT yet. The old regime is still de facto in force. |
+
+---
 
 ## Sources
 
-- `data/sources.json` → `bct-cir-2025-13`, `bct-cir-2025-10`, `bct-cir-2025-03`, `bct-cir-2026-04`, `tunisia-forex-deregulation-dec-2025`, `forex-cash-25k`
-- `data/bct_circulars.json` → schéma structuré
-- `compte-devises.md` (volet pratique)
+- `data/sources.json` → `bct-cir-2025-13`, `bct-cir-2025-10`, `bct-cir-2025-03`, `bct-cir-2026-04`, `tunisia-forex-deregulation-dec-2025-announcement`, `forex-cash-25k`
+- `data/bct_circulars.json` → structured schema
+- `compte-devises.md` (practical side)

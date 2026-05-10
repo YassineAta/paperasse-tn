@@ -1,120 +1,120 @@
-# Code des Sociétés Commerciales (CSC) — articles clés pour SUARL/SARL
+# Code des Sociétés Commerciales (CSC) — key articles for SUARL / SARL
 
-## Cadre légal
+## Legal framework
 
-Le **Code des Sociétés Commerciales** est régi par la **Loi n°2000-93 du 3 novembre 2000**, modifiée plusieurs fois. Source intégrale : https://www.jurisitetunisie.com/tunisie/codes/csc/Menu.htm
+The **Code des Sociétés Commerciales** is governed by **Law no. 2000-93 of 3 November 2000**, amended several times. Full source: https://www.jurisitetunisie.com/tunisie/codes/csc/Menu.htm
 
-[REQUIRES MANUAL LEGAL VERIFICATION: lister tous les amendements postérieurs à 2020, certains très récents — chercher dans JORT 2023-2026]
+[REQUIRES MANUAL LEGAL VERIFICATION: list every amendment after 2020, some are very recent — search JORT 2023–2026]
 
-## Structure du CSC pertinente pour freelance
+## CSC structure relevant to freelancers
 
-| Livre | Contenu | Articles indicatifs |
+| Book | Content | Indicative articles |
 |---|---|---|
-| Livre I | Dispositions générales | art. 1 - 19 |
-| Livre II | Sociétés à responsabilité limitée (SARL, SUARL) | art. 90 - 159 |
-| Livre III | Sociétés anonymes (SA) | art. 160 - 388 |
-| Livre IV | Sociétés en commandite | art. 389+ |
-| Livre V | Sociétés de personnes | art. 397+ |
+| Book I | General provisions | art. 1 – 19 |
+| Book II | Limited liability companies (SARL, SUARL) | art. 90 – 159 |
+| Book III | Joint-stock companies (SA) | art. 160 – 388 |
+| Book IV | Limited partnerships | art. 389+ |
+| Book V | Partnerships | art. 397+ |
 
-> Pour le freelance qui se constitue : Livre II est l'essentiel. Voir surtout articles **90-159**.
+> For a freelancer incorporating, Book II is the core. Articles **90–159** in particular.
 
-## Articles clés SUARL / SARL
+## Key SUARL / SARL articles
 
-[REQUIRES MANUAL LEGAL VERIFICATION: contenu exact de chaque article — confirmer libellé via texte officiel]
+[REQUIRES MANUAL LEGAL VERIFICATION: exact text of each article — confirm the wording in the official text]
 
-### Art. 90-95 : dispositions générales SARL
+### Art. 90–95: SARL general provisions
 
-- Forme commerciale, nombre d'associés (2-50 pour SARL)
-- Responsabilité limitée aux apports
-- Capital minimum [REQUIRES VERIFICATION: 1 000 DT confirmer]
+- Commercial form, number of shareholders (2–50 for SARL).
+- Liability limited to contributions.
+- Minimum capital [REQUIRES VERIFICATION: confirm 1 000 TND].
 
-### Art. 96-100 : constitution
+### Art. 96–100: incorporation
 
-- Statuts écrits obligatoires
-- Mentions obligatoires dans les statuts (raison sociale, siège, objet, capital, durée, etc.)
-- Publication au JORT
+- Written articles of association mandatory.
+- Mandatory mentions in the articles (name, registered office, object clause, capital, duration, etc.).
+- JORT publication.
 
-### Art. 101-115 : apports et capital
+### Art. 101–115: contributions and capital
 
-- Apports en numéraire et en nature
-- Évaluation des apports en nature
-- Capital social, parts sociales, libération
+- Contributions in cash and in kind.
+- Valuation of in-kind contributions.
+- Share capital, shares, paid-in amount.
 
-### Art. 116-127 : gestion
+### Art. 116–127: management
 
-- Désignation et révocation des gérants
-- Pouvoirs et limites
-- Responsabilité civile et pénale des gérants
+- Appointment and removal of managers.
+- Powers and limits.
+- Civil and criminal liability of managers.
 
-### Art. 128-138 : décisions des associés
+### Art. 128–138: shareholder decisions
 
-- Assemblées générales ordinaires (AGO) et extraordinaires (AGE)
-- Majorités requises
-- Procès-verbaux et registres
+- Ordinary (AGO) and extraordinary (AGE) general meetings.
+- Required majorities.
+- Minutes and registers.
 
-### Art. 139-148 : contrôle, comptes annuels
+### Art. 139–148: control, annual accounts
 
-- Tenue de comptabilité
-- Approbation des comptes
-- Dépôt au RNE
+- Bookkeeping.
+- Approval of accounts.
+- Filing with the RNE.
 
-### Art. 148-159 : SUARL spécifiquement
+### Art. 148–159: SUARL specifically
 
-- Art. 148 : définition SUARL (associé unique)
-- Art. 149-154 : règles propres à l'associé unique
-- Art. 155-159 : transformation SUARL ↔ SARL
+- Art. 148: SUARL definition (single shareholder).
+- Art. 149–154: specific rules for the sole shareholder.
+- Art. 155–159: SUARL ↔ SARL conversion.
 
-## Différences SUARL vs SARL — synthèse pratique
+## SUARL vs SARL — practical summary
 
-| Critère | SUARL | SARL |
+| Criterion | SUARL | SARL |
 |---|---|---|
-| Nombre d'associés | 1 | 2 - 50 |
-| Capital minimum | 1 000 DT | 1 000 DT |
-| Statuts | Simplifiés | Plus complexes (relations associés) |
-| Décisions | Par l'associé unique (PV consigné dans registre) | AGO/AGE selon majorités CSC |
-| Cessions de parts | Pas applicable (associé unique) | Conditions de cession dans statuts + agrément |
-| Transformation | SUARL → SARL automatique si entrée d'un 2e associé | Bascule SA possible si dépassement seuils |
-| Responsabilité gérant | Articles 116-127 et règles spécifiques | Idem |
+| Number of shareholders | 1 | 2 – 50 |
+| Minimum capital | 1 000 TND | 1 000 TND |
+| Articles of association | Simpler | More complex (shareholder rules) |
+| Decisions | By the sole shareholder (minute in the register) | AGO / AGE per CSC majorities |
+| Share transfers | Not applicable (sole shareholder) | Transfer conditions in articles + approval |
+| Conversion | SUARL → SARL automatic if a 2nd shareholder joins | Possible SA switch above thresholds |
+| Manager liability | Articles 116–127 plus specific rules | Same |
 
-## Régimes de société choisis selon profil
+## Which company form by profile
 
-### Freelance dev seul, CA < 100k DT/an
-→ **SUARL** typiquement, sauf si on reste en patente forfaitaire
+### Solo freelance dev, revenue < 100k TND/year
+→ Usually **SUARL**, unless you stay on patente forfaitaire.
 
-### Studio dev 2-5 personnes, projets partagés
-→ **SARL** (permet répartition des parts entre associés)
+### Dev studio with 2–5 people, shared projects
+→ **SARL** (allows share splits between partners).
 
-### Levée de fonds prévue / actionnariat large
-→ **SA** (mais complexité ↑↑, audit comptes obligatoire)
+### Fundraising planned / wide shareholder base
+→ **SA** (but complexity ↑↑, mandatory account audit).
 
-### Activité avec risque illimité indispensable (rare)
-→ Société en nom collectif (déconseillé pour tech freelance)
+### Activity requiring unlimited liability (rare)
+→ General partnership (not recommended for tech freelancers).
 
-## Sociétés totalement exportatrices — régime d'avantage
+## Fully exporting companies — benefit regime
 
-[src: tunisieindustrie.nat.tn — Code Incitations Investissement Loi 2016-71]
+[src: tunisieindustrie.nat.tn — Investment Code, Law 2016-71]
 
-Une SUARL/SARL qui réalise **plus de 70%** de son CA en export bénéficie de :
-- **IS 0%** pendant période d'incitation (durée à reconfirmer LF 2026)
-- **TVA suspendue** sur achats locaux et imports équipement
-- **Avantages CNSS** spécifiques (taux préférentiels possibles)
-- **Régime douanier privilégié** (admission temporaire, etc.)
+A SUARL / SARL that makes **more than 70%** of its revenue from exports benefits from:
+- **IS 0%** during the incentive period (duration to reconfirm against 2026 Finance Law).
+- **VAT suspended** on local purchases and imports of equipment.
+- **Specific CNSS benefits** (preferential rates possible).
+- **Privileged customs regime** (temporary admission, etc.).
 
-[REQUIRES MANUAL LEGAL VERIFICATION: seuil 70% + durée période incitation 2026 — vérifier modifications LF 2026 sur Code Investissement]
+[REQUIRES MANUAL LEGAL VERIFICATION: 70% threshold + 2026 incentive-period duration — check 2026 Finance Law changes to the Investment Code]
 
-## Articles à citer pour clauses standard SUARL
+## Articles to cite for standard SUARL clauses
 
-Pour un statuts SUARL minimal, les clauses doivent renvoyer (entre autres) à :
-- Art. 90-91 (forme et responsabilité)
-- Art. 96 (mentions obligatoires)
-- Art. 148-149 (associé unique)
-- Art. 116-118 (gérance)
-- Art. 139 (comptes annuels)
+For a minimal SUARL articles document, clauses should refer (among others) to:
+- Art. 90–91 (form and liability)
+- Art. 96 (mandatory mentions)
+- Art. 148–149 (sole shareholder)
+- Art. 116–118 (management)
+- Art. 139 (annual accounts)
 
-Voir le modèle dans `statuts-suarl-clauses.md`.
+See the template in `statuts-suarl-clauses.md`.
 
 ## Sources
 
 - `data/sources.json` → `code-societes-commerciales`, `code-incitations-investissement`
-- `rne.md` (procédure d'inscription)
+- `rne.md` (registration procedure)
 - `statuts-suarl-clauses.md` (template)
