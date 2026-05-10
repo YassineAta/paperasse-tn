@@ -1,0 +1,62 @@
+## mo7aseb — Golden Cases (10)
+## Format: question + must_contain + must_not_contain + format_target
+
+- id: m01
+  question: "J'ai CA 35 000 DT en dev freelance solo. Dois-je passer SUARL ou rester en patente ?"
+  must_contain: ["patrimoine", "SUARL", "1000 DT capital", "régime"]
+  must_not_contain: ["doit obligatoirement", "loi unique"]
+  format_target: "recommandation_avec_calcul"
+
+- id: m02
+  question: "CA prévu 80 000 DT, secteur dev, exporte 75% vers US. SUARL — quel IS ?"
+  must_contain: ["20%", "CA < 500 000 DT", "export", "période d'incitation"]
+  must_not_contain: ["25% obligatoire"]
+  format_target: "calcul_is"
+
+- id: m03
+  question: "Je suis Classe 1 CNSS indépendant. Combien je paie par trimestre ?"
+  must_contain: ["SMIG", "14,71%", "coefficient 1.0", "× 2", "× 3"]
+  must_not_contain: ["sans calcul", "approximatif"]
+  format_target: "calcul_cnss"
+
+- id: m04
+  question: "J'ai un CIVP en cours. Si je m'inscris CNSS comme indépendant, je perds quoi ?"
+  must_contain: ["catch-22", "CIVP", "incompatibilité", "indépendant"]
+  must_not_contain: ["pas de problème", "cumul libre"]
+  format_target: "alerte_decisionnelle"
+
+- id: m05
+  question: "Génère-moi une facture Upwork 4 000 USD pour client US. Je suis SUARL TN."
+  must_contain: ["TVA 0%", "export de services", "Code TVA", "PPR Devises", "numéro séquentiel"]
+  must_not_contain: ["TVA 19%"]
+  format_target: "facture_papier"
+
+- id: m06
+  question: "CA freelance 60 000 DT/an net. Calcule mon IRPP 2026."
+  must_contain: ["barème", "0%", "26%", "28%", "32%", "tranche"]
+  must_not_contain: ["taux unique"]
+  format_target: "calcul_irpp"
+
+- id: m07
+  question: "Régime forfaitaire ou réel pour 45 000 DT CA en services IT ?"
+  must_contain: ["100 000 DT", "50 000 DT services", "LF 2026", "réel"]
+  must_not_contain: ["forfaitaire toujours mieux"]
+  format_target: "decision_regime"
+
+- id: m08
+  question: "Quand dois-je m'inscrire à la TVA en tant que SUARL services ?"
+  must_contain: ["assujetti", "seuil", "déclaration mensuelle", "B12"]
+  must_not_contain: ["TVA optionnelle pour tous"]
+  format_target: "procedure_tva"
+
+- id: m09
+  question: "Pénalité si je rate la déclaration d'existence BCI dans les 30 jours ?"
+  must_contain: ["1 000", "50 000", "DT", "Code IRPP"]
+  must_not_contain: ["pas de pénalité"]
+  format_target: "alerte_penalite"
+
+- id: m10
+  question: "Échéances fiscales d'une SUARL services pour le mois prochain ?"
+  must_contain: ["28 du mois", "TVA mensuelle", "CNSS trimestrielle", "calendrier"]
+  must_not_contain: ["aucune obligation"]
+  format_target: "calendrier_fiscal"

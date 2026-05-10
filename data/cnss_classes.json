@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "CNSS — Classes de cotisation pour travailleurs non-salariés (indépendants)",
+    "country": "TN",
+    "applicable_year": 2026,
+    "source_ids": ["cnss-non-salaries", "cleiss-tunisie-cotisations", "smig-2025"],
+    "status": "verified_with_caveats",
+    "last_checked": "2026-05-10"
+  },
+  "rate_pct": 14.71,
+  "frequency": "trimestrielle",
+  "smig_base_dt": 508,
+  "smig_base_note": "Valeur SMIG-48h utilisée par CNSS comme base assiette. [REQUIRES MANUAL LEGAL VERIFICATION: confirmer 508 DT vs autre valeur via décret SMIG en vigueur Q2 2026]",
+  "formula": "cotisation_trimestrielle = SMIG_base * coefficient * 2 * (rate_pct/100) * 3",
+  "classes": [
+    {"class": 1,  "coefficient": 1.0,  "assiette_mensuelle_dt": 508,   "cotisation_trimestrielle_dt": 448},
+    {"class": 2,  "coefficient": 1.5,  "assiette_mensuelle_dt": 762,   "cotisation_trimestrielle_dt": 673},
+    {"class": 3,  "coefficient": 2.0,  "assiette_mensuelle_dt": 1016,  "cotisation_trimestrielle_dt": 897},
+    {"class": 4,  "coefficient": 3.0,  "assiette_mensuelle_dt": 1524,  "cotisation_trimestrielle_dt": 1345},
+    {"class": 5,  "coefficient": 4.0,  "assiette_mensuelle_dt": 2032,  "cotisation_trimestrielle_dt": 1793},
+    {"class": 6,  "coefficient": 5.0,  "assiette_mensuelle_dt": 2540,  "cotisation_trimestrielle_dt": 2241},
+    {"class": 7,  "coefficient": 7.0,  "assiette_mensuelle_dt": 3556,  "cotisation_trimestrielle_dt": 3138},
+    {"class": 8,  "coefficient": 10.0, "assiette_mensuelle_dt": 5080,  "cotisation_trimestrielle_dt": 4482},
+    {"class": 9,  "coefficient": 14.0, "assiette_mensuelle_dt": 7112,  "cotisation_trimestrielle_dt": 6275},
+    {"class": 10, "coefficient": 18.0, "assiette_mensuelle_dt": 9144,  "cotisation_trimestrielle_dt": 8068}
+  ],
+  "calculation_disclaimer": "Cotisations trimestrielles arrondies pour visualisation. Classes 2-9 coefficient inférés du pattern CNSS 1→18 — [REQUIRES MANUAL LEGAL VERIFICATION: confirmer chaque coefficient classe-par-classe via cnss.tn/fr/web/non-salarie/]. Classe 1 et 10 ancrées sources.",
+  "civp_conflict": {
+    "description": "Affiliation CNSS indépendant ferme accès aux dispositifs CIVP/Karama (insertion jeunes diplômés)",
+    "anchor": "Formulaires emploi.nat.tn exigent attestation de non-affiliation CNSS",
+    "status": "verified_pattern_needs_recheck",
+    "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: confirmer texte Arrêté CIVP en vigueur 2026 — la règle a pu être assouplie]"
+  }
+}

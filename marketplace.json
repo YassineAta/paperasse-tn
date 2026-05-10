@@ -1,0 +1,47 @@
+{
+  "name": "paperasse-tn",
+  "version": "0.1.0",
+  "description": "Skills Claude pour la paperasse tunisienne — freelancer, dev, jeune entrepreneur. Fork TN du repo paperasse (FR).",
+  "country": "TN",
+  "language": ["fr", "ar-tn"],
+  "license": "MIT",
+  "repository": "local",
+  "maintainer": "paperasse-tn contributors",
+  "disclaimer": "Outil d'aide à la compréhension. Ne remplace ni expert-comptable agréé OECT, ni avocat, ni notaire. Toute décision fiscale/juridique doit être validée par un professionnel agréé.",
+  "skills": [
+    {
+      "slug": "mo7aseb",
+      "name": "Mo7aseb — Expert-Comptable IA TN",
+      "path": "mo7aseb/SKILL.md",
+      "scope": "PCG TN simplifié, IRPP, IS, TVA, CNSS indépendant, régime forfaitaire vs réel, factures, déclarations",
+      "tools_required": ["Read", "Grep", "Bash"]
+    },
+    {
+      "slug": "bct-shield",
+      "name": "BCT-Shield — Compliance Change TN",
+      "path": "bct-shield/SKILL.md",
+      "scope": "Code des Changes, circulaires BCT (2025-13, 2026-04), déréglementation forex déc 2025, compte PPR Devises, carte technologique, Diwana tech import",
+      "tools_required": ["Read", "Grep"]
+    },
+    {
+      "slug": "3adel-ichhad",
+      "name": "3adel-Ichhad — Notaire/Juriste IA TN",
+      "path": "3adel-ichhad/SKILL.md",
+      "scope": "Code des Sociétés Commerciales, statuts SUARL/SARL, inscription RNE, déclaration existence BCI, friction clerk RNE",
+      "tools_required": ["Read", "Grep"]
+    }
+  ],
+  "shared_layers": {
+    "data": "data/",
+    "templates": "templates/",
+    "evals": "evals/"
+  },
+  "verification": {
+    "protocol": "triple_fact_check",
+    "markers": ["[REQUIRES MANUAL LEGAL VERIFICATION]", "[REQUIRES NOTAIRE SIGNATURE]"],
+    "audit": "data/sources.json (last_checked + status fields)",
+    "link_checker": "evals/check_sources.py"
+  },
+  "sources_layer": "data/sources.json",
+  "format_canon": "data/output_formats.json"
+}

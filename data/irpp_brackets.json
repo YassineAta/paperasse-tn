@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "title": "Barème IRPP — Impôt sur le Revenu des Personnes Physiques",
+    "country": "TN",
+    "applicable_year": 2026,
+    "legal_basis": "Loi de Finances 2026 — confirme barème introduit par LF 2025",
+    "source_ids": ["irpp-bareme-2026", "note-commune-3-2025"],
+    "status": "verified",
+    "last_checked": "2026-05-10"
+  },
+  "brackets": [
+    {"from": 0,     "to": 5000,    "rate_pct": 0,  "cumul_max": 0},
+    {"from": 5001,  "to": 20000,   "rate_pct": 26, "cumul_max": 3900},
+    {"from": 20001, "to": 30000,   "rate_pct": 28, "cumul_max": 6700},
+    {"from": 30001, "to": 50000,   "rate_pct": 32, "cumul_max": 13100},
+    {"from": 50001, "to": null,    "rate_pct": 35, "cumul_max": null}
+  ],
+  "deductions": {
+    "chef_de_famille": 150,
+    "par_enfant_a_charge_max5": 100,
+    "par_parent_a_charge": 150,
+    "cnss_salarie_pct": 9.18,
+    "cnss_non_salarie_pct": 14.71
+  },
+  "minimums": {
+    "min_imposition_dt_per_year": 45,
+    "css_personne_physique_2025_pct": 0.5,
+    "css_personne_physique_default_pct": 1.0
+  },
+  "is_rates": {
+    "default_pct": 25,
+    "reduced_ca_under_500k_pct": 20,
+    "agriculture_peche_artisanat_pct": 10,
+    "export_period_pct": 0,
+    "export_post_period_pct": 10,
+    "notes": "Taux export 0% pendant période d'incitation, puis 10% — [REQUIRES MANUAL LEGAL VERIFICATION: confirmer durée exacte période d'incitation post-LF 2026 via Code Incitations Investissement]"
+  },
+  "regime_forfaitaire": {
+    "plafond_ca_commercial_artisanal_dt": 100000,
+    "plafond_ca_services_dt": 50000,
+    "ca_under_10k_forfait_rural_dt": 100,
+    "ca_under_10k_forfait_urbain_dt": 200,
+    "ca_10k_to_100k_pct_of_ca": 3,
+    "lf_2026_flat_amounts_range_dt": [4000, 5000],
+    "lf_2026_rural_reduction_pct": 50,
+    "notes": "Plafonds inchangés depuis 2012 — non révisés inflation. LF 2026 introduit forfaits 4-5k DT/an selon activité."
+  },
+  "penalties": {
+    "existence_declaration_non_filed_dt_range": [1000, 50000]
+  }
+}

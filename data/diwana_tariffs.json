@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "title": "Diwana / Douane — Tarifs import équipement tech pour freelancer/dev",
+    "country": "TN",
+    "last_checked": "2026-05-10",
+    "source_ids": ["douane-tarif", "ict-duty-20pct-2018", "trade-gov-tunisia-tariffs", "thd-dedouanement-tic", "ngp-douane-tunisie"]
+  },
+  "calculation_method": {
+    "base": "CIF — Cost + Insurance + Freight",
+    "formula": "Total = CIF + (CIF * droit_douane_pct) + (CIF * tva_pct) + (CIF * tva_pct * autres_taxes_pct)",
+    "simplified_formula_laptop": "Total ≈ CIF * (1 + 0.19)  // 0% droit + 19% TVA",
+    "simplified_formula_smartphone": "Total ≈ CIF * (1 + 0.20) * (1 + 0.19)  // 20% droit + 19% TVA"
+  },
+  "items": [
+    {
+      "label": "Ordinateur portable / Laptop",
+      "hs_code_indicative": "8471.30",
+      "droit_douane_pct": 0,
+      "tva_pct": 19,
+      "total_charge_pct": 19,
+      "status": "verified",
+      "source_url": "https://www.trade.gov/country-commercial-guides/tunisia-import-tariffs",
+      "notes": "0% droit de douane, mais 19% TVA sur CIF + redevance douanière éventuelle"
+    },
+    {
+      "label": "Smartphone / Téléphone mobile",
+      "hs_code_indicative": "8517.13",
+      "droit_douane_pct": 20,
+      "tva_pct": 19,
+      "total_charge_approx_pct": 42.8,
+      "status": "verified",
+      "source_url": "https://www.agenceecofin.com/telecom/2109-50439-tunisie-les-produits-telecoms-importes-seront-soumis-a-des-droits-de-douane-de-20-des-le-1er-janvier-2018",
+      "notes": "Décret 2017 effet 1er janv 2018 — augmentation à 20% droit. Total ~42.8% = (1+0.20)*(1+0.19)-1."
+    },
+    {
+      "label": "Ordinateur de bureau / Desktop",
+      "hs_code_indicative": "8471.41/49",
+      "droit_douane_pct": 10,
+      "tva_pct": 19,
+      "total_charge_approx_pct": 30.9,
+      "status": "partially_verified",
+      "source_url": "https://www.thd.tn/tunisie-dedouanement-des-produits-tic-comment-eviter-les-tarifs-excessifs/",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: confirmer taux desktop courant via tarif-douanier.gov.tn]"
+    },
+    {
+      "label": "GPU / Carte graphique standalone",
+      "hs_code_indicative": "8473.30",
+      "droit_douane_pct": null,
+      "tva_pct": 19,
+      "status": "unverified",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: GPU comme pièce détachée vs unité complète change le HS code et le droit. Vérifier tarif-douanier.gov.tn HS 8473.30]"
+    }
+  ],
+  "myths_debunked": [
+    {
+      "myth": "Seuil de minimis 1000 TND import sans droits",
+      "status": "NOT_FOUND_IN_OFFICIAL_SOURCES",
+      "verdict": "Probable folklore. Aucune source officielle douane.gov.tn ne confirme. Tout import passe par déclaration en douane peu importe la valeur."
+    }
+  ],
+  "concrete_examples_thd": {
+    "source_url": "https://www.thd.tn/tunisie-dedouanement-des-produits-tic-comment-eviter-les-tarifs-excessifs/",
+    "anchors_dt": [40, 430],
+    "notes": "Anchors extraits par BA7ATH — 40 DT et 430 DT figurent comme exemples concrets de dédouanement. Lire l'article pour contexte exact."
+  },
+  "exonerations": {
+    "code_incitations_investissement": {
+      "ref": "Loi 2016-71 — Code des Incitations à l'Investissement",
+      "scope": "Entreprises totalement exportatrices peuvent importer équipement avec exonération droits + TVA suspendue",
+      "freelance_applicability": "Indirecte — nécessite statut entreprise + agrément. Patente seule n'y donne PAS droit.",
+      "status": "verified_principle_needs_specifics",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: lister conditions exactes pour SUARL totalement exportatrice]"
+    }
+  },
+  "bct_2026_04_overlap": {
+    "warning": "Circulaire BCT 2026-04 restreint l'accès aux devises pour importation 'produits non prioritaires'. Même si la douane autorise, la banque peut refuser le transfert international. Vérifier list annexée 2026-04 avant commande.",
+    "source_url": "https://www.challenges.tn/economie/tout-savoir-sur-la-circulaire-bct-2026-4-restrictions-et-liste-des-produits-non-prioritaires/"
+  }
+}

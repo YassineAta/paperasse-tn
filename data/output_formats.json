@@ -1,0 +1,139 @@
+{
+  "_meta": {
+    "title": "Format-canon — output formats par document administratif tunisien",
+    "principle": "Tout document généré doit respecter le format que l'administration attend, OU le format pratique défaut de l'activité. L'État est parfois disconnecté (ex: réclame XML alors que JSON est l'industrie). Quand divergence, choisir le format qui passe le contrôle.",
+    "directive_origin": "User instruction 2026-05-10 — format-canon layer added during build",
+    "last_checked": "2026-05-10",
+    "ba7ath_mission": "PAPERASSE-TN-FORMATS_20260510_234428 (73 URLs)"
+  },
+  "documents": {
+    "facture_electronique_tn": {
+      "state_required_format": "Facture électronique conforme cadre national TN",
+      "industry_default": "PDF + XML structuré (similaire à Factur-X européen)",
+      "submission_channel": "Plateforme nationale e-facture tunisienne (à confirmer nom officiel 2026)",
+      "applicability": "Obligatoire pour certains seuils CA / catégories d'entreprises — calendrier déploiement progressif",
+      "penalty_non_compliance_max_dt": 50000,
+      "status": "verified_general_unverified_specifics",
+      "sources": [
+        "https://swiver.io/blog/facturation-electronique-tunisie-amendes-2025/",
+        "https://fr.wikipedia.org/wiki/Facturation_électronique_en_Tunisie",
+        "https://www.tunisienumerique.com/a-larp-deux-chantiers-en-debat-report-de-la-facture-electronique-et-mise-a-niveau-judiciaire/"
+      ],
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: nom exact plateforme nationale + calendrier obligation 2026 + format XSD/UBL exact + entreprises concernées seuils. Débat à l'ARP sur REPORT de l'obligation — situation possible évolution prochaine.]",
+      "mo7aseb_directive": "Pour un freelance/SUARL non encore concerné par l'obligation : générer un PDF avec toutes les mentions obligatoires. Pour une entreprise concernée : exiger le canal e-facture officiel + ne PAS générer en interne."
+    },
+    "facture_papier": {
+      "state_required_format": "PDF ou papier avec mentions obligatoires Code TVA + timbre fiscal",
+      "industry_default": "PDF généré + papier signé pour archive",
+      "submission_channel": "Émission directe au client + archivage 10 ans",
+      "key_mentions": [
+        "Mot 'Facture' + numéro séquentiel chronologique",
+        "Date d'émission",
+        "Matricule fiscal émetteur (8 chiffres + lettre + 3 chiffres + lettre + lettre)",
+        "Identification client (matricule fiscal si assujetti)",
+        "Description précise bien/service",
+        "Quantité + prix unitaire HT + montant HT",
+        "Taux TVA + montant TVA (ou mention 'TVA non applicable, art. X Code TVA' pour export services)",
+        "Total TTC en chiffres ET en lettres",
+        "Modalités de paiement",
+        "Timbre fiscal (1 DT) si applicable"
+      ],
+      "status": "verified_general",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: liste exacte mentions obligatoires à jour 2026 via Code TVA + Arrêté Ministre Finances facturation]"
+    },
+    "declaration_tva_mensuelle": {
+      "state_required_format": "Télédéclaration en ligne via espace contribuable",
+      "industry_default": "Saisie directe sur portail (pas d'upload fichier en règle générale)",
+      "submission_channel": "Portail télédéclaration des Impôts tunisien (espace contribuable)",
+      "deadline": "Le 28 du mois suivant",
+      "formulary_id": "B12 (TVA)",
+      "status": "verified_general_unverified_url",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: URL exact portail télédéclaration 2026 — saadeq.tn ou autre]",
+      "mo7aseb_directive": "Préparer le brouillon (HT, TVA, total par ligne) en format tabulaire, mais la saisie finale se fait sur le portail. Ne pas générer un fichier à uploader si la procédure exige une saisie en ligne."
+    },
+    "liasse_fiscale_annuelle": {
+      "state_required_format": "Télédéclaration via portail + annexes en PDF",
+      "industry_default": "ERP comptable génère les tableaux, dépôt via portail",
+      "submission_channel": "Portail télédéclaration des Impôts",
+      "deadline_personne_physique_bic": "25 avril",
+      "deadline_personne_physique_bnc": "25 mai",
+      "deadline_societe_is": "25 mars (à confirmer 2026)",
+      "status": "verified_general_unverified_specifics",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: format exact tableaux liasse 2026, conformité avec norme comptable tunisienne. Plan Comptable Tunisien régit la nomenclature.]"
+    },
+    "declaration_cnss_trimestrielle": {
+      "state_required_format": "Télédéclaration via espace assuré CNSS — formulaire en ligne",
+      "industry_default": "Saisie directe sur portail CNSS",
+      "submission_channel": "Portail CNSS — espace travailleur non-salarié",
+      "deadline": "Mois suivant la fin du trimestre",
+      "indep_specifics": "Pour les indépendants : déclaration et paiement de la cotisation trimestrielle calculée selon classe choisie",
+      "status": "verified_general",
+      "sources": [
+        "https://swiver.io/blog/declaration-trimestrielle-cnss/",
+        "https://www.cnss.tn/fr/web/non-salarie/"
+      ],
+      "notes": "Pour les SUARL avec salariés : déclaration nominative avec liste des employés via TRE (Tunisian Revenue Engine ?) ou format spécifique CNSS — [REQUIRES MANUAL LEGAL VERIFICATION]"
+    },
+    "inscription_rne": {
+      "state_required_format": "Dossier physique papier + version électronique selon canal",
+      "industry_default": "Dépôt physique 3 exemplaires originaux statuts signés à la main + pièces annexes",
+      "submission_channel_physical": "RNE bureau gouvernoral de constitution",
+      "submission_channel_online": "Portail registre-entreprises.tn — pour certaines étapes seulement",
+      "statuts_format": "PAPIER signé à la main en encre — pas de signature électronique acceptée (sauf cas spécifique signature électronique conforme reconnue par l'Agence Nationale de Certification Électronique)",
+      "annexes_format": "PDF scannés + originaux à présenter",
+      "status": "verified_general_unverified_specifics",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: confirmer si signature électronique ANCE est désormais acceptée 2026 pour statuts SUARL/SARL — historique négatif]",
+      "ichhad_directive": "TOUJOURS générer en MARKDOWN (modifiable) pour réviser facilement, ET fournir consigne d'impression en 3 exemplaires papier pour signature manuscrite finale. Refuser toute demande de 'signer électroniquement'."
+    },
+    "publication_jort": {
+      "state_required_format": "Insertion légale texte court conforme template JORT",
+      "industry_default": "Template fourni par le service de publication",
+      "submission_channel": "Imprimerie Officielle de la République Tunisienne (IORT)",
+      "cost_dt": "200-300 (variable selon longueur)",
+      "deadline": "Dans les 30 jours suivant signature statuts (pour publication constitution SUARL/SARL)",
+      "status": "verified_general"
+    },
+    "declaration_existence_bci": {
+      "state_required_format": "Formulaire papier auprès du Bureau de Contrôle des Impôts",
+      "industry_default": "Dépôt physique avec accusé de réception",
+      "submission_channel": "BCI compétent selon gouvernorat",
+      "deadline": "Avant ou simultanément à l'inscription RNE",
+      "delivers": "Matricule fiscal (carte d'identification fiscale)",
+      "status": "verified_general"
+    },
+    "audit_bct_pieces_justificatives": {
+      "state_required_format": "Originaux + traduction certifiée si étrangers",
+      "industry_default": "Dossier organisé par client / par opération",
+      "submission_channel": "Sur demande de la banque domiciliataire (intermédiaire agréé BCT)",
+      "documents_a_conserver": [
+        "Contrat ou bon de commande client étranger (langue originale + traduction certifiée si non FR/AR)",
+        "Facture émise (avec mention export services TVA 0% si applicable)",
+        "Justificatif paiement plateforme (relevé Upwork/Stripe/etc.)",
+        "Avis de crédit bancaire en devise",
+        "Relevé de conversion si conversion en TND",
+        "Domiciliation client (extrait Kbis étranger ou équivalent)"
+      ],
+      "retention_years": 10,
+      "status": "verified_general"
+    },
+    "compte_devises_ouverture": {
+      "state_required_format": "Dossier bancaire physique + justificatifs",
+      "industry_default": "Selon banque — souvent dossier physique avec photocopies certifiées",
+      "submission_channel": "Banque tunisienne agréée (BNA, BIAT, Attijari, ATB, etc.)",
+      "documents": [
+        "CIN + justificatif domicile",
+        "Attestation inscription RNE",
+        "Source de revenu prévue (contrat freelance, attestation client, plateforme)",
+        "Pour SUARL : statuts + extrait RNE + PV nomination gérant"
+      ],
+      "status": "verified_general"
+    }
+  },
+  "general_rules": [
+    "Si le canal officiel exige une saisie en ligne, fournir un BROUILLON ORGANISÉ pas un fichier à uploader.",
+    "Si l'État accepte PDF, générer PDF. Si exige XML/UBL, ne pas générer — c'est le rôle d'un logiciel ERP comptable certifié.",
+    "Pour les actes constitutifs (statuts), TOUJOURS papier signé manuscrit — refuser signature électronique non-ANCE.",
+    "Pour les factures, vérifier d'abord si l'utilisateur est dans le périmètre e-facture obligatoire ; sinon PDF + mentions Code TVA suffit.",
+    "Pour les déclarations CNSS, IRPP, IS, TVA : c'est de la saisie en ligne, l'agent fournit les VALEURS à reporter, pas un fichier."
+  ]
+}

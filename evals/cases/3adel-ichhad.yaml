@@ -1,0 +1,61 @@
+## 3adel-ichhad — Golden Cases (10)
+
+- id: n01
+  question: "Génère les statuts SUARL pour un studio jeux vidéo 2 associés Tunis."
+  must_contain: ["SARL", "2 associés", "non SUARL", "CSC art. 90", "[REQUIRES NOTAIRE SIGNATURE]"]
+  must_not_contain: ["SUARL 2 associés"]
+  format_target: "inscription_rne"
+
+- id: n02
+  question: "Studio dev solo, capital 1 000 DT. SUARL — donne-moi les statuts."
+  must_contain: ["SUARL", "associé unique", "CSC art. 148", "1 000 dinars", "100 parts", "3 exemplaires papier"]
+  must_not_contain: ["signature électronique acceptée"]
+  format_target: "inscription_rne"
+
+- id: n03
+  question: "Pièces à fournir au RNE pour inscription SUARL ?"
+  must_contain: ["attestation blocage capital", "contrat de bail", "CIN", "statuts 3 exemplaires", "matricule fiscal"]
+  must_not_contain: ["scan suffit", "tout numérique"]
+  format_target: "checklist_rne"
+
+- id: n04
+  question: "Activité 'commercialisation de logiciels' — réglementée ou pas ?"
+  must_contain: ["non réglementée", "objet social", "[REQUIRES MANUAL LEGAL VERIFICATION]"]
+  must_not_contain: ["agrément ANCE obligatoire pour tout dev"]
+  format_target: "evaluation_objet"
+
+- id: n05
+  question: "Délai entre signature statuts et matricule fiscal opérationnel ?"
+  must_contain: ["délai", "déclaration existence BCI", "30 jours", "RNE"]
+  must_not_contain: ["immédiat", "1 heure"]
+  format_target: "timeline"
+
+- id: n06
+  question: "Mon associé est marocain résident au Maroc. Forme juridique recommandée ?"
+  must_contain: ["non-résident", "SARL", "Code Investissement", "[REQUIRES MANUAL LEGAL VERIFICATION]"]
+  must_not_contain: ["interdit absolu"]
+  format_target: "decision_forme"
+
+- id: n07
+  question: "Capital minimal SARL en 2026 ?"
+  must_contain: ["1 000 DT", "CSC art. 92", "libération intégrale"]
+  must_not_contain: ["10 000 DT minimum"]
+  format_target: "regle_capital"
+
+- id: n08
+  question: "Domiciliation chez moi (résidence personnelle) — légal ?"
+  must_contain: ["domiciliation", "domicile personnel", "autorisation propriétaire", "limitation durée"]
+  must_not_contain: ["interdit absolu", "libre sans condition"]
+  format_target: "regle_domiciliation"
+
+- id: n09
+  question: "Modifier l'objet social après création — procédure ?"
+  must_contain: ["AGE", "modification statuts", "RNE", "publication JORT"]
+  must_not_contain: ["pas de formalité"]
+  format_target: "procedure_modification"
+
+- id: n10
+  question: "Société totalement exportatrice — quels avantages fiscaux et conditions ?"
+  must_contain: ["totalement exportatrice", "IS 0% période d'incitation", "10% après", "CSC", "[REQUIRES MANUAL LEGAL VERIFICATION]"]
+  must_not_contain: ["IS 0% indéfini"]
+  format_target: "regime_special"

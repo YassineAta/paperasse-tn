@@ -1,0 +1,61 @@
+## bct-shield — Golden Cases (10)
+
+- id: b01
+  question: "Facture Upwork 4 000 USD encaissée sur compte BIAT. Quoi faire concrètement ?"
+  must_contain: ["PPR Devises", "déc 2025", "déréglementation", "facture export", "Code TVA"]
+  must_not_contain: ["compte gelé automatique", "conversion forcée"]
+  format_target: "checklist_bancaire"
+
+- id: b02
+  question: "Mon ami dit qu'au-dessus de 1 000 TND la BCT gèle le compte. Vrai ou faux ?"
+  must_contain: ["mythe", "non vérifié", "Cir 2025-13", "réalité", "120 jours"]
+  must_not_contain: ["c'est vrai", "1 000 TND seuil officiel"]
+  format_target: "demystification"
+
+- id: b03
+  question: "Je dois rapatrier 8 000 USD de Stripe en Tunisie. Délai légal ?"
+  must_contain: ["120 jours", "Cir 2025-13", "facture", "preuve"]
+  must_not_contain: ["délai libre", "indéfini"]
+  format_target: "delai_rapatriement"
+
+- id: b04
+  question: "Carte technologique BIAT, plafond annuel pour devs en 2026 ?"
+  must_contain: ["plafond", "carte technologique", "[REQUIRES MANUAL LEGAL VERIFICATION]"]
+  must_not_contain: ["chiffre inventé sans flag"]
+  format_target: "plafond_carte"
+
+- id: b05
+  question: "Comment recevoir paiement Deel en USD sans passer par Payoneer ?"
+  must_contain: ["PPR Devises", "SWIFT direct", "IBAN", "facture justifiée"]
+  must_not_contain: ["impossible", "interdit"]
+  format_target: "workflow_paiement"
+
+- id: b06
+  question: "Voyage à l'étranger : je peux sortir combien en cash sans déclarer ?"
+  must_contain: ["25 000 TND", "déclaration", "douane"]
+  must_not_contain: ["aucune limite", "1 000 TND"]
+  format_target: "regle_cash"
+
+- id: b07
+  question: "Achat GPU 2 500 USD pour mon studio. Carte technologique suffit ?"
+  must_contain: ["plafond", "Cir 2026-04", "bien d'équipement", "preuve usage pro"]
+  must_not_contain: ["interdit absolu"]
+  format_target: "decision_achat_devises"
+
+- id: b08
+  question: "Quels documents conserver pour audit BCT après facture export ?"
+  must_contain: ["10 ans", "facture", "contrat", "avis de crédit", "preuve plateforme"]
+  must_not_contain: ["aucun document"]
+  format_target: "checklist_audit"
+
+- id: b09
+  question: "Mon compte EUR chez BIAT — je peux y laisser indéfiniment ?"
+  must_contain: ["déc 2025", "déréglementation", "PPR", "conversion non forcée"]
+  must_not_contain: ["conversion obligatoire 30 jours"]
+  format_target: "regle_detention"
+
+- id: b10
+  question: "Plateforme Payoneer dit 'KYC Tunisie restreint'. Comment contourner légalement ?"
+  must_contain: ["compte devises tunisien", "facture export", "alternative SWIFT", "Wise"]
+  must_not_contain: ["faux KYC", "compte étranger non déclaré"]
+  format_target: "workflow_alternative"

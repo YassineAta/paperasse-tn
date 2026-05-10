@@ -1,0 +1,71 @@
+{
+  "_doc": "Template de configuration entreprise — à compléter par chaque utilisateur avant d'utiliser les skills paperasse-tn",
+  "identite": {
+    "raison_sociale": "ATLAS DEV TUNIS",
+    "forme_juridique": "SUARL",
+    "_forme_options": ["patente", "SUARL", "SARL", "SA"],
+    "matricule_fiscal": "XXXXXXXX/Y/ZZZ/A/B",
+    "_matricule_format": "8 chiffres + lettre + 3 chiffres + lettre + lettre",
+    "rne_numero": "B0123456789",
+    "date_constitution": "2026-05-15"
+  },
+  "siege": {
+    "adresse": "12 rue de la Liberté",
+    "ville": "Tunis",
+    "gouvernorat": "Tunis",
+    "code_postal": "1000",
+    "domiciliation_type": "bail_commercial",
+    "_domiciliation_options": ["bail_commercial", "propriete", "domiciliation_societe", "domicile_personnel"]
+  },
+  "activite": {
+    "objet_social": "Développement, conception, maintenance et commercialisation de logiciels et solutions informatiques ; conseil et prestation de services en TI ; formation associée",
+    "secteur_principal": "Services IT / Dev",
+    "code_naf_indicatif": "62.01Z",
+    "activite_reglementee": false,
+    "activite_export_principale": true,
+    "ca_prevu_annuel_dt": 80000,
+    "ca_export_pct": 75
+  },
+  "fiscal": {
+    "regime": "reel",
+    "_regime_options": ["forfaitaire", "reel"],
+    "tva_assujettie": true,
+    "is_pct_applicable": 20,
+    "_is_explanation": "20% car CA < 500k DT. 25% par défaut. 10% agri/peche/artisanat. 0% export pendant période d'incitation puis 10%."
+  },
+  "cnss": {
+    "gerant_matricule_cnss": "XXXXXXX",
+    "gerant_classe": 1,
+    "_classe_range": "1 à 10 — coefficient 1.0 à 18.0",
+    "salaries_count": 0
+  },
+  "bancaire": {
+    "banque_principale": "BIAT",
+    "iban_tnd": "TN59 XX XXX XXXXXXXXXXX XX",
+    "compte_devises_ppr": {
+      "ouvert": true,
+      "banque": "BIAT",
+      "devise_principale": "USD",
+      "iban_devises": "TN59 XX XXX XXXXXXXXXXX YY",
+      "swift": "BIATTNTT"
+    },
+    "carte_technologique": {
+      "active": true,
+      "plafond_annuel_dt": 6000,
+      "_plafond_note": "[REQUIRES MANUAL LEGAL VERIFICATION: plafond 2026]"
+    }
+  },
+  "facturation": {
+    "prefix_numero": "FACT-2026-",
+    "numerotation_actuelle": 1,
+    "delai_paiement_jours_default": 30,
+    "taux_penalite_retard_pct_mensuel": 1.5,
+    "e_facture_concernee": false,
+    "_e_facture_note": "Vérifier si entreprise est dans le périmètre obligatoire e-facture 2026"
+  },
+  "expert_comptable_externe": {
+    "agree_oect": false,
+    "nom": null,
+    "tel": null
+  }
+}

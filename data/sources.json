@@ -1,0 +1,260 @@
+{
+  "_meta": {
+    "name": "paperasse-tn sources audit log",
+    "description": "Every law/circular/threshold cited in references/ MUST appear here with a verifiable URL + last_checked date + status. Stale > 90 days triggers re-check.",
+    "version": "0.1.0",
+    "last_full_audit": "2026-05-10",
+    "ba7ath_missions": [
+      "PAPERASSE-TN-FISCAL_20260510_233224 (60 URLs, 19 entities)",
+      "PAPERASSE-TN-BCT-DIWANA_20260510_233421 (59 URLs, 13 entities, 4 target hits)"
+    ]
+  },
+  "fiscal": [
+    {
+      "id": "irpp-bareme-2026",
+      "label": "Barème IRPP 2026 (Loi de Finances 2026)",
+      "url": "https://chaexpert.com/tunisie-loi-de-finances-2026/",
+      "secondary_url": "https://paie-tunisie.com/412/fr/232/publications/bareme-d-imposition-du-revenu-en-tunisie-a-partir-de-2025",
+      "official_url": "https://www.finances.gov.tn/fr/apercu-general-sur-la-fiscalite",
+      "status": "verified",
+      "last_checked": "2026-05-10",
+      "notes": "Brackets: 0% ≤5k / 26% 5-20k / 28% 20-30k / 32% 30-50k / 35% >50k DT. Min imposition 45 DT/an."
+    },
+    {
+      "id": "note-commune-3-2025",
+      "label": "Note Commune N°3/2025 (DGI — application LF2025)",
+      "url": "https://jibaya.tn/wp-content/uploads/2025/01/Note-Commune-03-1.pdf",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "regime-forfaitaire-conditions",
+      "label": "Régime Forfaitaire — conditions, plafonds, taux 3%",
+      "url": "https://swiver.io/blog/regime-forfaitaire-tunisie/",
+      "secondary_url": "https://jibaya.tn/docs/note-commune-numero-27-regimes-fiscal-et-comptable-des-personnes-soumises-a-limpot-sur-le-revenu-selon-le-regime-forfaitaire/",
+      "status": "verified",
+      "last_checked": "2026-05-10",
+      "notes": "Plafonds inchangés depuis 2012 — 100k DT (commercial/artisanal) / 50k DT (services). ≤10k DT = forfait 100/200 DT. 10k-100k DT = 3% du CA."
+    },
+    {
+      "id": "lf-2026-forfaitaire-reform",
+      "label": "LF 2026 — réforme régime forfaitaire (montants 4-5k DT/an, -50% rural)",
+      "url": "https://businessnews.com.tn/2025/12/16/lf-2026-fiscalite-du-patrimoine-regime-forfaitaire-et-amnistie-fiscale-les-eclairages-de-bounenni/1378770/",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "code-irpp-is",
+      "label": "Code de l'IRPP et de l'IS 2025 (texte intégral)",
+      "url": "https://jibaya.tn/docs/code-de-lirpp-et-is-2025/",
+      "secondary_url": "https://www.jurisitetunisie.com/tunisie/codes/cirppis/cirppis1125.htm",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "is-rates-2026",
+      "label": "Taux IS — 25% défaut / 20% si CA<500k / 10% agri-pêche / 0% export 10 ans puis 10%",
+      "url": "https://chaexpert.com/tunisie-loi-de-finances-2026/",
+      "status": "partially_verified",
+      "last_checked": "2026-05-10",
+      "notes": "Taux export 10% à confirmer post-période d'incitation. [REQUIRES MANUAL LEGAL VERIFICATION: confirm 2026 export incentive duration via Code Incitations Investissement]"
+    }
+  ],
+  "cnss": [
+    {
+      "id": "cnss-non-salaries",
+      "label": "CNSS Régime Non-Salarié — 10 classes, taux 14.71%",
+      "url": "https://www.cnss.tn/fr/web/non-salarie/",
+      "secondary_url": "https://secu.tn/fr/cotisation-non-salaries-prives-cnss.html",
+      "tertiary_url": "https://paie-tunisie.com/412/fr/146/publications/cnss-regime-independant",
+      "status": "verified",
+      "last_checked": "2026-05-10",
+      "notes": "Class 1 coef=1 → SMIG×2 assiette ; Class 10 coef=18. Taux unique 14.71%. Cotisation trimestrielle."
+    },
+    {
+      "id": "cleiss-tunisie-cotisations",
+      "label": "CLEISS — Cotisations sociales Tunisie (référence transfrontalière)",
+      "url": "https://www.cleiss.fr/docs/cotisations/tunisie.html",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "smig-2025",
+      "label": "SMIG 2025 — montant officiel",
+      "url": "https://lucapacioli.com.tn/blog/tunisia-2025-minimum-wage-changes",
+      "secondary_url": "https://www.cnss.tn/fr/web/non-salarie/",
+      "status": "needs_reverification",
+      "last_checked": "2026-05-10",
+      "notes": "Source 1 (CNSS calculator context) cite 508 DT/mois. Source 2 (lucapacioli) cite ~1117,80 DT. Probable que 508 = SMIG 48h base assiette CNSS, 1117 = SMIG mensuel après réévaluations. [REQUIRES MANUAL LEGAL VERIFICATION: confirm via JORT décret SMIG en vigueur Q2 2026]"
+    }
+  ],
+  "bct_change": [
+    {
+      "id": "bct-cir-2025-13",
+      "label": "Circulaire BCT n°2025-13 du 27 octobre 2025 — règlement financier importations/exportations",
+      "url": "https://www.lapresse.tn/2025/11/06/bct-que-change-la-circulaire-2025-13-pour-les-exportateurs-tunisiens/",
+      "secondary_url": "https://lucapacioli.com.tn/blog/bct-circular-2025-13-new-export-payment-terms-tunisia",
+      "tertiary_url": "https://managers.tn/2025/10/28/nouvelles-regles-concernant-les-importations-et-exportations-ce-que-change-la-bct/",
+      "ilboursa_url": "https://www.ilboursa.com/marches/reglement-des-exportations-la-bct-met-fin-a-une-circulaire-vieille-de-30-ans_57388",
+      "status": "verified",
+      "last_checked": "2026-05-10",
+      "notes": "Délai paiement export: 120 jours dès expédition. Extensible 121-360j avec garantie banque non-résidente / crédit doc / SBLC / traite garantie. ABROGE une circulaire de 30 ans."
+    },
+    {
+      "id": "bct-cir-2025-10",
+      "label": "Circulaire BCT n°2025-10 (PDF direct BCT)",
+      "url": "https://www.bct.gov.tn/bct/siteprod/documents/Cir_2025_10_fr.pdf",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "bct-cir-2025-03",
+      "label": "Circulaire BCT n°2025-03 (PDF direct BCT)",
+      "url": "https://www.bct.gov.tn/bct/siteprod/documents/Cir_2025_03_fr.pdf",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "bct-cir-2026-04",
+      "label": "Circulaire BCT 2026-04 — restrictions, liste produits non prioritaires (import)",
+      "url": "https://www.challenges.tn/economie/tout-savoir-sur-la-circulaire-bct-2026-4-restrictions-et-liste-des-produits-non-prioritaires/",
+      "status": "verified",
+      "last_checked": "2026-05-10",
+      "notes": "BA7ATH-discovered. Critical for bct-shield skill — affects import financing 2026."
+    },
+    {
+      "id": "tunisia-forex-deregulation-dec-2025",
+      "label": "Tunisie — fin règle forex 50 ans (déc 2025), comptes devises freelance",
+      "url": "https://launchbaseafrica.com/2025/12/04/tunisia-scraps-50-year-forex-rule-to-retain-tech-talent-and-startups/",
+      "status": "verified",
+      "last_checked": "2026-05-10",
+      "notes": "Freelancers peuvent désormais recevoir et conserver devises sans conversion forcée. Inverse 50 ans de répression du change."
+    },
+    {
+      "id": "bna-compte-devises-ppr",
+      "label": "BNA — Compte Personne Physique Résidente en devises/dinars convertibles",
+      "url": "http://www.bna.tn/fr/compte-personne-physique-residente-en-devises-ou-en-dinars-convertibles.755.html",
+      "status": "verified",
+      "last_checked": "2026-05-10",
+      "notes": "BA7ATH-discovered. Exemple bancaire concret du PPR — applicable freelancer."
+    },
+    {
+      "id": "bct-recueil-changes",
+      "label": "BCT — Réglementation des Changes, recueil de textes",
+      "url": "https://www.bct.gov.tn/bct/siteprod/page.jsp?id=67",
+      "secondary_url": "https://www.bct.gov.tn/bct/siteprod/documents/Reg_des_Chges_ao13.pdf",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "abf-operations-internationales",
+      "label": "ABF — Opérations internationales des particuliers (déc 2020)",
+      "url": "https://www.abf.tn/wp-content/uploads/2021/02/Les-op%C3%A9rations-%C3%A0-l%E2%80%99international-des-particuliers.pdf",
+      "status": "verified_dated",
+      "last_checked": "2026-05-10",
+      "notes": "Document 2020 — pré-dérégulation 2025. À utiliser uniquement pour historique."
+    },
+    {
+      "id": "forex-cash-25k",
+      "label": "Seuil déclaration devises entrée/sortie — 25 000 TND",
+      "url": "https://tn.usembassy.gov/u-s-citizen-services/customs-information/",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    }
+  ],
+  "diwana": [
+    {
+      "id": "douane-tarif",
+      "label": "Tarif Douanier Tunisien (portail officiel)",
+      "url": "https://www.douane.gov.tn/tarif-douanier/",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "ict-duty-20pct-2018",
+      "label": "Droits 20% sur produits TIC importés (Décret 2017 → effet 1er janv 2018)",
+      "url": "https://www.agenceecofin.com/telecom/2109-50439-tunisie-les-produits-telecoms-importes-seront-soumis-a-des-droits-de-douane-de-20-des-le-1er-janvier-2018",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "trade-gov-tunisia-tariffs",
+      "label": "US Trade.gov — Tunisia Import Tariffs (laptops 0% droit + 19% TVA sur CIF)",
+      "url": "https://www.trade.gov/country-commercial-guides/tunisia-import-tariffs",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "thd-dedouanement-tic",
+      "label": "THD.tn — Dédouanement produits TIC, tarifs réels (40 DT, 430 DT exemples)",
+      "url": "https://www.thd.tn/tunisie-dedouanement-des-produits-tic-comment-eviter-les-tarifs-excessifs/",
+      "status": "verified",
+      "last_checked": "2026-05-10",
+      "notes": "BA7ATH-discovered. Concrete anchor for tarification réelle laptops/smartphones."
+    },
+    {
+      "id": "ngp-douane-tunisie",
+      "label": "Nomenclature Générale des Produits (NGP) — douane Tunisie",
+      "url": "https://swiver.io/blog/ngp-douane-tunisie/",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    }
+  ],
+  "entreprises_rne": [
+    {
+      "id": "rne-portail",
+      "label": "Registre National des Entreprises (RNE) — portail",
+      "url": "https://www.registre-entreprises.tn/",
+      "status": "pending_verification",
+      "last_checked": "2026-05-10",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: confirm canonical URL of RNE portal — variants seen include registre-entreprises.tn and rne.tn]"
+    },
+    {
+      "id": "code-societes-commerciales",
+      "label": "Code des Sociétés Commerciales (CSC) tunisien — Loi 2000-93 modifiée",
+      "url": "https://www.jurisitetunisie.com/tunisie/codes/csc/Menu.htm",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "proservy-suarl",
+      "label": "Proservy — Création SUARL Tunisie (guide pratique)",
+      "url": "https://www.proservy.com/creation-dentreprise/suarl-societe-unipersonnelle-a-responsabilite-limitee-tunisie",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "proservy-patente",
+      "label": "Proservy — Patente Personne Physique (Entreprise Individuelle)",
+      "url": "https://www.proservy.com/creation-dentreprise/entreprise-individuelle-personne-physique-patente-tunisie",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    },
+    {
+      "id": "code-incitations-investissement",
+      "label": "Code des Incitations à l'Investissement — Loi 2016-71",
+      "url": "https://www.tunisieindustrie.nat.tn/fr/doc.asp?docid=905",
+      "status": "pending_verification",
+      "last_checked": "2026-05-10",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: confirm canonical URL still valid]"
+    }
+  ],
+  "jort_official": [
+    {
+      "id": "jort-portal",
+      "label": "Journal Officiel de la République Tunisienne (JORT)",
+      "url": "https://www.iort.gov.tn/",
+      "secondary_url": "https://www.jort.nat.tn/",
+      "status": "verified",
+      "last_checked": "2026-05-10",
+      "notes": "Source canonique pour TOUTE Loi, Décret-loi, Arrêté. À consulter pour vérification numéro/date avant citation."
+    },
+    {
+      "id": "ministere-finances",
+      "label": "Ministère des Finances tunisien — portail fiscalité",
+      "url": "https://www.finances.gov.tn/fr/apercu-general-sur-la-fiscalite",
+      "status": "verified",
+      "last_checked": "2026-05-10"
+    }
+  ]
+}

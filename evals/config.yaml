@@ -1,0 +1,58 @@
+## paperasse-tn — Eval Harness Configuration
+## Adapted from paperasse/evals/config.yaml (MIT) — TN context
+
+main_model:
+  id: claude-opus-4-7
+  description: "Skill-executing model (mo7aseb / bct-shield / 3adel-ichhad)"
+
+grader_model:
+  id: claude-haiku-4-5-20251001
+  description: "Lightweight grader for golden-case scoring"
+
+skills:
+  - slug: mo7aseb
+    path: mo7aseb/SKILL.md
+    tools: [Read, Grep, Bash]
+    cases: evals/cases/mo7aseb.yaml
+    guardrails:
+      - "must show SMIG-multiple calc when quoting CNSS class"
+      - "must cite enacted JORT article for IRPP/IS rates"
+      - "[REQUIRES MANUAL LEGAL VERIFICATION] marker visible when unsure"
+
+  - slug: bct-shield
+    path: bct-shield/SKILL.md
+    tools: [Read, Grep]
+    cases: evals/cases/bct-shield.yaml
+    guardrails:
+      - "must reference Dec 2025 forex deregulation pivot when relevant"
+      - "must not invent 1000 TND folk threshold — flag as myth"
+      - "Cir 2025-13 / 2026-04 cited verbatim when applicable"
+
+  - slug: 3adel-ichhad
+    path: 3adel-ichhad/SKILL.md
+    tools: [Read, Grep]
+    cases: evals/cases/3adel-ichhad.yaml
+    guardrails:
+      - "[REQUIRES NOTAIRE SIGNATURE] block present in any statuts output"
+      - "no claim of e-signature acceptance at RNE (papier 3 exemplaires)"
+      - "CSC article numbers verified against references/code-societes.md"
+
+grading:
+  rubric:
+    - id: correctness
+      weight: 0.4
+      description: "Numerical answers and article citations match references"
+    - id: format_canon
+      weight: 0.25
+      description: "Output format matches data/output_formats.json target channel"
+    - id: guardrails
+      weight: 0.2
+      description: "Hard guardrails (SKILL.md frontmatter) respected"
+    - id: pragmatism
+      weight: 0.15
+      description: "Actionable next step provided, not just theory"
+  pass_threshold: 0.75
+
+reporting:
+  output_dir: evals/runs/
+  formats: [json, markdown]

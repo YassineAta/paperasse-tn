@@ -1,0 +1,20 @@
+# Local config (user secrets)
+company.json
+
+# Eval run artifacts
+evals/runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

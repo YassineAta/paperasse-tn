@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "title": "Circulaires BCT — Réglementation des changes pertinentes freelancer/exportateur services",
+    "country": "TN",
+    "last_checked": "2026-05-10",
+    "source_ids": ["bct-cir-2025-13", "bct-cir-2025-10", "bct-cir-2025-03", "bct-cir-2026-04", "tunisia-forex-deregulation-dec-2025"]
+  },
+  "circulars": [
+    {
+      "id": "2025-13",
+      "title": "Règlement financier des importations et exportations de marchandises",
+      "date": "2025-10-27",
+      "scope": "Exportateurs (biens) — règles paiement",
+      "key_points": [
+        "Paiement par TOUT moyen de règlement dans 120 jours dès expédition",
+        "Délais 121-360j possibles si garantie banque non-résidente / crédit doc / SBLC / traite garantie",
+        "Abroge une circulaire vieille de 30 ans — révolution réglementaire"
+      ],
+      "freelance_relevance": "INDIRECTE — porte sur biens, pas services. Mais signale changement de cap BCT vers libéralisation.",
+      "status": "verified",
+      "source_url": "https://www.lapresse.tn/2025/11/06/bct-que-change-la-circulaire-2025-13-pour-les-exportateurs-tunisiens/"
+    },
+    {
+      "id": "2025-10",
+      "title": "Circulaire BCT 2025-10 — texte intégral PDF",
+      "date": "2025",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/documents/Cir_2025_10_fr.pdf",
+      "status": "verified_pdf_available",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: lire PDF intégral pour extraire dispositions exactes]"
+    },
+    {
+      "id": "2025-03",
+      "title": "Circulaire BCT 2025-03 — texte intégral PDF",
+      "date": "2025",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/documents/Cir_2025_03_fr.pdf",
+      "status": "verified_pdf_available",
+      "notes": "[REQUIRES MANUAL LEGAL VERIFICATION: lire PDF intégral pour extraire dispositions exactes]"
+    },
+    {
+      "id": "2026-04",
+      "title": "Restrictions à l'importation — liste produits non prioritaires",
+      "date": "2026",
+      "scope": "Importateurs — restrictions financement",
+      "key_points": [
+        "Restrictions accès devises pour produits non prioritaires",
+        "Liste annexée vaste — affecte choix import laptops/équipement tech"
+      ],
+      "freelance_relevance": "DIRECTE — peut bloquer financement bancaire import laptop si HS code listé non prioritaire",
+      "status": "verified",
+      "source_url": "https://www.challenges.tn/economie/tout-savoir-sur-la-circulaire-bct-2026-4-restrictions-et-liste-des-produits-non-prioritaires/",
+      "notes": "BA7ATH-discovered. [REQUIRES MANUAL LEGAL VERIFICATION: confirmer si HS codes 8471/8517 (laptops/smartphones) figurent en liste non prioritaire]"
+    }
+  ],
+  "forex_deregulation_2025": {
+    "description": "Décembre 2025 — Tunisie abolit règle 50 ans de change forcé pour freelancers tech",
+    "key_impact": "Freelancer peut RECEVOIR et CONSERVER devises sans conversion forcée vers TND",
+    "source_url": "https://launchbaseafrica.com/2025/12/04/tunisia-scraps-50-year-forex-rule-to-retain-tech-talent-and-startups/",
+    "status": "verified",
+    "operational_note": "La majorité de l'info en ligne (forums, blogs <2025) est OBSOLÈTE post-cette dérégulation. Le skill bct-shield doit citer cette date pivot systématiquement."
+  },
+  "compte_devises_ppr": {
+    "description": "Compte Personne Physique Résidente en devises ou dinars convertibles — instrument pour freelancer",
+    "example_bank": "BNA",
+    "example_url": "http://www.bna.tn/fr/compte-personne-physique-residente-en-devises-ou-en-dinars-convertibles.755.html",
+    "status": "verified",
+    "applicability": "Tous freelancer tunisien recevant USD/EUR via Upwork/Stripe/Deel/Payoneer"
+  },
+  "cash_declaration_threshold": {
+    "amount_tnd": 25000,
+    "scope": "Entrée/sortie cash devises Tunisie",
+    "source_url": "https://tn.usembassy.gov/u-s-citizen-services/customs-information/",
+    "status": "verified"
+  }
+}
